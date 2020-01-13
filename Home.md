@@ -1,8 +1,8 @@
 Welcome to the Pharo VM wiki!
 
-This is a continuation of the work in Opensmalltak-vm.
+This is a continuation of the work in Opensmalltak-VM.
 
-- [What Versions do we have](PharoVM Versions)
+- [What Versions do we have](PharoVM-Versions)
 - How to contribute
 - Reporting Issues
 - Context
