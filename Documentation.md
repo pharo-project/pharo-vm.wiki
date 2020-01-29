@@ -10,15 +10,19 @@ There are two things in plan:
 - and (2) some little improvements in the SDL support (VM + image) to make it run smoothly in the idle VM (now it requires a loop pooling the events, we want a push model).
 
 
-
+### How to try
 ```
 wget -O - get.pharo.org/64/80+vmHeadlessLatest | bash
 ``` 
-should do the magic
-and then if you run the ./pharo-ui Pharo.image
+
+and then if you run the 
+
+```
+./pharo-ui Pharo.image
+```
 it will be using SDL
-tell me if you have more doubts
+
 Also you can download the VM separated.
-https://files.pharo.org/vm/pharo-spur64-headless/win/PharoVM-8.3.0-b612fd5f-win64-bin.zip
-https://files.pharo.org/vm/pharo-spur64-headless/linux/PharoVM-8.3.0-b612fd5-linux64-bin.zip
-https://files.pharo.org/vm/pharo-spur64-headless/mac/PharoVM-8.3.0-b612fd5-mac64-bin.zip
+* [https://files.pharo.org/vm/pharo-spur64-headless/win/PharoVM-8.3.0-b612fd5f-win64-bin.zip](https://files.pharo.org/vm/pharo-spur64-headless/win/PharoVM-8.3.0-b612fd5f-win64-bin.zip)
+* [https://files.pharo.org/vm/pharo-spur64-headless/linux/PharoVM-8.3.0-b612fd5-linux64-bin.zip](https://files.pharo.org/vm/pharo-spur64-headless/linux/PharoVM-8.3.0-b612fd5-linux64-bin.zip)
+* [https://files.pharo.org/vm/pharo-spur64-headless/mac/PharoVM-8.3.0-b612fd5-mac64-bin.zip](https://files.pharo.org/vm/pharo-spur64-headless/mac/PharoVM-8.3.0-b612fd5-mac64-bin.zip)
