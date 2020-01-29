@@ -10,7 +10,7 @@ Each version is handled in a different branch.
 
 - Cog: This branch is in sync (or tries to be) with the corresponding branch of the Opensmalltalk-vm repository. As this is the main branch in their repository, we use it to fetch and contribute changes.
 
-- headless: Experimental version. It removes all event and window handling from the VM and passes it to the image. The image is responsible to open or not a window and to handle the events. 
+- headless: Experimental version. It removes all event and window handling from the VM and passes it to the image. The image is responsible to open or not a window and to handle the events. It uses SDL20 for now. Check the documentation page if you want to experiment with it. 
 
 - idle: Experimental version. It adds an interruptable idle loop to the VM. This reduces the active checking time done by the VM to handle sockets and events. When a socket or an event arrives the VM is wakened up. 
 Also, the socket and file implementation has been unified in all platforms.
