@@ -1,3 +1,12 @@
+## Virtual Machine documentation
+
+We are starting to document the Virtual Machine as a form of a Pharo book.
+* [https://github.com/SquareBracketAssociates/Booklet-PharoVirtualMachine](https://github.com/SquareBracketAssociates/Booklet-PharoVirtualMachine)
+The contents is limited for now. What is important to understand is that we are reverse engineering the Virtual Machine logic as executable unit tests and they are committed in branches of this repository. 
+
+There are other sources of documentation
+* [https://clementbera.wordpress.com](https://clementbera.wordpress.com) Clement is the designer and implementor of the Sista system. 
+* [http://www.mirandabanda.org/cogblog/](http://www.mirandabanda.org/cogblog/) Eliot is the father of the Cog VM and Spur memory management. 
 
 ## How to use the SDL support 
 Pharo offered SDL support for windowing systems since years but it was not the main one. 
@@ -6,8 +15,8 @@ The consortium is doing an effort in removing event and windowing handling from 
 Pharo is using SDL already, the headless VM already uses it from the image to unify world UI in the different platforms. The world with SDL (if you run the image with the headless VM, where the VM is headless but the image handles the UI) has smooth scrolling and better handling of events.
 
 There are two things in plan: 
-- (1) a backward compatibility plugin to execute Pharo 7 images (and maybe older) in the headless VM, 
-- and (2) some little improvements in the SDL support (VM + image) to make it run smoothly in the idle VM (now it requires a loop pooling the events, we want a push model).
+* (1) a backward compatibility plugin to execute Pharo 7 images (and maybe older) in the headless VM, 
+* and (2) some little improvements in the SDL support (VM + image) to make it run smoothly in the idle VM (now it requires a loop pooling the events, we want a push model).
 
 
 ### How to try
