@@ -17,3 +17,15 @@ Also, the socket and file implementation has been unified in all platforms.
 
 - feature/cogmt: Experimental version. It implements the multi-threaded interpreter using a global lock. As only one of the interpreters is running at the time. [Details about the design](https://hal.archives-ouvertes.fr/hal-02379275/document)
 
+## Flavors
+
+Additionally the headless, and idle versions support different flavors for the generation of the VM.
+
+The accepted flavours for the moment are as follows:
+
+- *StackVM*: VM with context to native stack mapping, without JIT
+- *CoInterpreter*: VM with JIT
+- *CoInterpreterMT*: VM with JIT + Multi-Threaded FFI callouts (non-blocking)
+- *CoInterpreterWithQueueFFI*: VM with JIT + Queue Based FFI callouts (non-blocking) and callbacks
+
+All of them have Spur as the memory model. 
