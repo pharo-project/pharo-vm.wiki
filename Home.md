@@ -9,4 +9,4 @@ This is a continuation of the work in Opensmalltak-VM.
 - [Documentation](Documentation)
 - [Roadmap](Roadmap)
 - [Building in different OS](Building-in-different-OS)
-- [How to build a Plugin](How-to-build-a-Plugin)
+- [How to build a Plugin (EMPTY SO FAR)](How-to-build-a-Plugin)
