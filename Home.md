@@ -3,7 +3,7 @@ Welcome to the Pharo VM wiki!
 This is a continuation of the work in Opensmalltak-VM.
 
 - [What Versions do we have](PharoVM-Versions)
-- [How to contribute(EMPTY SO FAR)](How-to-contribute)
+- [How to contribute](How-to-contribute)
 - [Reporting Issues(EMPTY SO FAR)](Reporting-Issues)
 - [Features](Features)
 - [Documentation](Documentation)
