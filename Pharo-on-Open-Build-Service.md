@@ -63,27 +63,18 @@ This will trigger the build.
 
 *WARNING: It will not trigger dependent builds (like `pharo9-ui`)*
 
-## About Distros
+## Structure per Distros
 
-debian usa ubuntu
-hay 3 "estilos"
-debian -> debian y debian derivados (ubuntu es uno)
-rpm -> fedora, rhat, opensuse y otros
-arch -> arch y manjaro (no se si hay otros)
-entonces ahí tenés los debian cosas
-los .dsc y .spec son para los rpm
-y el PKGBUILD es el de arch
+### Debian and derivates (e.g., Ubuntu)
 
-si hay cosas especiales hay un esquema de prefijos
-tipo
-pharo9-Debian_Testing.dsc
-es una regla especial para debian "Testing"
-podría haber
-pharo9-xUbuntu_20.04.dsc
+There are four files named `debian.(rules|compat|control|changelog)` that control the build.
+There is also a prefix schema for testing. For example: `pharo9-Debian_Testing.dsc`is a special rule for debian testing.
+New rules could be added using other prefixes, e.g., pharo9-xUbuntu_20.04.dsc.
 
-Pero en rpm, eso esta adentro del descriptor unico
-fijate en el pharo9.spec
-tenes
+### rpm based distros (e.g., fedora, redhat, opensuse)
+
+The files with extensions `.dsc` and `.spec` are for rpm based systems.
+In rpm, there is a single descriptor `pharo9.spec` that manages the differences between suse and fedora:
 ```
 %if 0%{?suse_version} || 0%{?sle_version} >= 150100
 BuildRequires:  clang 
@@ -96,11 +87,8 @@ BuildRequires:    openssl-devel libuuid-devel
 Requires:       glibc openssl libuuid %{name}-plugin-tffi
 %endif
 ```
-con las diferencias para suse y fedora
-te digo, una vez que lo aprendés, es medio facilongo
-pero aprenderlo es un bardo
-además porque la documentación es pobre
-por ejemplo esta linea:
+
+Another important aspect is the following workaround to bypass test phase on OSL versions, because rpath is no valid there:
 ```
 # Workaround to bypass test phase on OSL versions (rpath is no valid there, but 
 # we do not care as it will be ignored)
@@ -108,7 +96,12 @@ por ejemplo esta linea:
 export NO_BRP_CHECK_RPATH=true
 %endif
 ```
-la aprendí buscando otras configuraciones a ver como mierda resolvian el problema
+
+### arch based distros (e.g., arch, manjaro)
+
+arch -> arch y manjaro (no se si hay otros)
+PKGBUILD es el de arch
+
 
 ## Missing parts.
 As you can see, this worked fine as a PoC. To work properly, we need to:
