@@ -15,9 +15,9 @@ In general lines, the real problem is that OBS gives you an infrastucture to bui
 - OpenSuse Leap 15.1, 15.2, Thumbleweed
 - Arch (Manjaro)
 
-_NOTE: I let out ubuntu the .10 versions because they are not needed, the .04 versions will work too_
-_NOTE: I just added Fedora 33, but it need to be verified_
-_NOTE: OBS supports `aarch64` (for those distros that support it). Which means we will also be available to distribute our ARMv64 vms too)._
+_NOTE: I let out ubuntu the .10 versions because they are not needed, the .04 versions will work too_  
+_NOTE: I just added Fedora 33, but it need to be verified_  
+_NOTE: OBS supports `aarch64` (for those distros that support it). Which means we will also be available to distribute our ARMv64 vms too)._  
 
 # Project structure
 
@@ -68,13 +68,14 @@ This will trigger the build.
 ### Debian and derivates (e.g., Ubuntu)
 
 There are four files named `debian.(rules|compat|control|changelog)` that control the build.
-There is also a prefix schema for testing. For example: `pharo9-Debian_Testing.dsc`is a special rule for debian testing.
-New rules could be added using other prefixes, e.g., pharo9-xUbuntu_20.04.dsc.
+There is also a prefix schema for differences between distributions and/or versions. For example: `pharo9-Debian_Testing.dsc`is a special rule for debian testing.
+New rules could be added using other prefixes, e.g., `pharo9-xUbuntu_20.04.dsc`.
 
-### rpm based distros (e.g., fedora, redhat, opensuse)
+### rpm based distros (e.g., fedora, redhat, opensuse, etc.)
 
 The files with extensions `.dsc` and `.spec` are for rpm based systems.
-In rpm, there is a single descriptor `pharo9.spec` that manages the differences between suse and fedora:
+In rpm, there is a single descriptor `pharo9.spec` that manages the differences between all rpm based distributions and versions. 
+In our current version suse 15.1, 15.2 and Thumbleweed, and Fedora 31, 32:
 ```
 %if 0%{?suse_version} || 0%{?sle_version} >= 150100
 BuildRequires:  clang 
