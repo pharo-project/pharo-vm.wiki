@@ -33,7 +33,7 @@ Go to the `Manage Configurations` option, and edit the CMake variables with your
 ![image](https://user-images.githubusercontent.com/708322/99087773-72d3bd00-25cb-11eb-9a6c-8e4fc54104da.png)
 ![image](https://user-images.githubusercontent.com/708322/99087920-9dbe1100-25cb-11eb-9c2d-6cdf47029dbe.png)
 
-For a detailed explanation about the options, see ![Pharo CMake Configuration Options](cmake-configuration-options).
+For a detailed explanation about the options, see [Pharo CMake Configuration Options](cmake-configuration-options).
 
 ## Microsoft's Clang-cl vs MSVC compiler
 
