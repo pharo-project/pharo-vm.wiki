@@ -15,3 +15,7 @@ Such configuration options can be modified from CMake-aware IDEs (e.g., Visual s
 - **FEATURE_COMPILE_GNUISATION** Use gcc gnu extensions to compile the VM. Default `TRUE`
 - **FEATURE_COMPILE_INLINE_MEMORY_ACCESSORS**: Use inline memory accessors instead of macros. Required for MSVC compilation. `TRUE`
 - **WITHOUT_DEPENDENCIES**: Do not download nor build dependencies at build time. Default FALSE.
+
+# Nice tutorial about CMake
+- [https://foonathan.net/2016/07/cmake-dependency-handling/](https://foonathan.net/2016/07/cmake-dependency-handling/)
+- [https://cliutils.gitlab.io/modern-cmake/](https://cliutils.gitlab.io/modern-cmake/)
