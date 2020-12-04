@@ -103,6 +103,55 @@ export NO_BRP_CHECK_RPATH=true
 arch -> arch y manjaro (no se si hay otros)
 PKGBUILD es el de arch
 
+## Using in Ubuntu (in Ubuntu 20.04 at least)
+
+To run the build locally it is required to install the following packages:
+- osc
+- obs-build
+
+Also it is needed to add a library to the Perl lookup:
+
+```
+  export PERL5LIB=/usr/lib/obs-build/
+```
+
+And then as there is a problem with SSL certificate chain, we need to put a configuration to skip the validation of those.
+In the file ~/.config/osc/oscrc we need to add some configuration in the "api.opensuse.org" section:
+
+```
+sslcertck = 0
+```
+
+It will result in something like:
+
+```
+[https://api.opensuse.org]
+sslcertck = 0
+user=tesonep
+...
+```
+
+### Running the build locally
+
+Once we have correctly configured OSC and it is running, we can run the build locally by doing:
+
+```
+osc build Debian_10 pharo9.dsc
+```
+
+This is the build for Debian_10 but we can change different options there. 
+This is always building for the same architecture of the local machine. 
+
+When the build ends, it lists the paths of the resulting packages, as an example:
+
+```
+/var/tmp/build-root/Debian_10-x86_64/usr/src/packages/SOURCES.DEB/pharo9_9.0.orig.tar.gz
+/var/tmp/build-root/Debian_10-x86_64/usr/src/packages/SOURCES.DEB/pharo9_9.0.dsc
+/var/tmp/build-root/Debian_10-x86_64/usr/src/packages/SOURCES.DEB/pharo9_9.0.diff.gz
+
+/var/tmp/build-root/Debian_10-x86_64/usr/src/packages/DEBS/pharo9_9.0_amd64.deb
+/var/tmp/build-root/Debian_10-x86_64/usr/src/packages/DEBS/pharo9-dbgsym_9.0_amd64.deb
+```
 
 ## Missing parts.
 As you can see, this worked fine as a PoC. To work properly, we need to:
