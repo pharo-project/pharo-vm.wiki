@@ -43,6 +43,7 @@ Packages to Install
 - libtool
 - automake
 
+```bash
 sudo apt-get install \
 	build-essential \
 	gcc \
@@ -56,3 +57,4 @@ sudo apt-get install \
 	libssl-dev \
 	libtool \
 	automake 
+```
