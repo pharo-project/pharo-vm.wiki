@@ -48,39 +48,43 @@ sudo apt-get install pharo9
 ### Debian
 
 #### 9.0
-
+```
 echo "deb https://download.opensuse.org/repositories/devel:/languages:/pharo:/latest/Debian_9.0/ ./" >> pharo.list
 sudo cp pharo.list /etc/apt/sources.list.d/pharo.list
 wget https://download.opensuse.org/repositories/devel:/languages:/pharo:/latest/Debian_9.0/Release.key
 sudo apt-key add Release.key
 sudo apt-get update
 sudo apt-get install pharo9
+```
 
 #### 10.0
-
+```
 echo "deb https://download.opensuse.org/repositories/devel:/languages:/pharo:/latest/Debian_10.0/ ./" >> pharo.list
 sudo cp pharo.list /etc/apt/sources.list.d/pharo.list
 wget https://download.opensuse.org/repositories/devel:/languages:/pharo:/latest/Debian_10.0/Release.key
 sudo apt-key add Release.key
 sudo apt-get update
 sudo apt-get install pharo9
+```
 
 ### Raspbian (Raspberry Pi OS)
 
 #### 9.0
-
+```
 echo "deb https://download.opensuse.org/repositories/devel:/languages:/pharo:/latest/Raspbian_9.0/ ./" >> pharo.list
 sudo cp pharo.list /etc/apt/sources.list.d/pharo.list
 wget https://download.opensuse.org/repositories/devel:/languages:/pharo:/latest/Raspbian_9.0/Release.key
 sudo apt-key add Release.key
 sudo apt-get update
 sudo apt-get install pharo9
+```
 
 #### 10.0
-
+```
 echo "deb https://download.opensuse.org/repositories/devel:/languages:/pharo:/latest/Raspbian_10.0/ ./" >> pharo.list
 sudo cp pharo.list /etc/apt/sources.list.d/pharo.list
 wget https://download.opensuse.org/repositories/devel:/languages:/pharo:/latest/Raspbian_10.0/Release.key
 sudo apt-key add Release.key
 sudo apt-get update
 sudo apt-get install pharo9
+```
