@@ -5,6 +5,8 @@ Not all Pharo code is valid Slang code, and some parts of it have special C sema
 This makes Slang feel more like a DSL (domain specific language) than a general purpose language.
 This said, this document gives an overview of Slang's architecture.
 
+A simple showcase of Slang features is available at https://github.com/guillep/Slang-example
+
 # A multipass transpiler
 
 Slang is a multipass transpiler.
