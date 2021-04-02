@@ -83,7 +83,7 @@ The most notable VM transformation is the dispatch table transformation that tra
 
   self dispatchOn: aValue in: aTable
   
-will be transformed in a switch/case statements using "aValue" as the condition, and each of the elements in the table as the cases of the switch statements. This transformation also allows for "expansion" using the <expandCases> pragma, which duplicates the body of the case for each case and constant propagates the case value (e.g., 47), which allows for other optimizations like constant folding and dead code elimination.
+in a switch/case statements using "aValue" as the condition, and each of the elements in the table as the cases of the switch statements. This transformation also allows for "expansion" using the `<expandCases>` pragma, which duplicates the body of the case for each case and constant propagates the case value (e.g., 47), which allows for other optimizations like constant folding and dead code elimination.
 
 # Objectives, and associated tasks 
 
