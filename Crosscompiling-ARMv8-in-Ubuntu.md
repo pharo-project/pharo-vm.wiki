@@ -23,7 +23,7 @@ $ schroot -c arm64-ubuntu
 
 Packages to Install in the ARM environment.
 
-- build-essentials
+- build-essential
 - gcc 
 - g++
 - binutils
