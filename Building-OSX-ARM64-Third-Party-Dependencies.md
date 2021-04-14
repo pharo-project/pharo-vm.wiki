@@ -1,25 +1,29 @@
 pixman-0.40.0
 =============
 
+```bash
 ./configure --prefix=/Users/lse/dev/Pharo/thirdparty/ && make install
 
 cd /Users/lse/dev/Pharo/thirdparty/lib
 install_name_tool -id @executable_path/Plugins/libpixman-1.0.40.0.dylib libpixman-1.0.40.0.dylib
 zip -y pixman-0.40.0.zip libpixman-1*.dylib
-
+```
 
 libpng-1.6.37
 =============
 
+```bash
 ./configure --prefix=/Users/lse/dev/Pharo/thirdparty/ && make install
 
 cd /Users/lse/dev/Pharo/thirdparty/lib
 install_name_tool -id @executable_path/Plugins/libpng16.16.dylib libpng16.16.dylib
 zip -y libpng-1.6.37.zip libpng*.dylib
+```
 
 cairo-1.16.0
 ============
 
+```bash
 ./configure --prefix=/Users/lse/dev/Pharo/thirdparty/ && make install
 
 cd /Users/lse/dev/Pharo/thirdparty/lib
@@ -34,11 +38,13 @@ install_name_tool -change /opt/homebrew/opt/freetype/lib/libfreetype.6.dylib @ex
 install_name_tool -change /opt/homebrew/opt/libpng/lib/libpng16.16.dylib @executable_path/Plugins/libpng16.16.dylib libcairo.2.dylib
 
 zip -y cairo-1.16.0.zip libcairo.*dylib
+```
 
 freetype-2.10.0
 ===============
 
-https://download.savannah.gnu.org/releases/freetype/freetype-2.10.0.tar.gz
+```bash
+wget https://download.savannah.gnu.org/releases/freetype/freetype-2.10.0.tar.gz
 ./configure --prefix=/Users/lse/dev/Pharo/thirdparty/ && make install
 
 cd /Users/lse/dev/Pharo/thirdparty/lib
@@ -48,20 +54,24 @@ install_name_tool -id @executable_path/Plugins/libfreetype.6.dylib libfreetype.6
 install_name_tool -change /opt/homebrew/opt/libpng/lib/libpng16.16.dylib @executable_path/Plugins/libpng16.16.dylib libfreetype.6.dylib
 
 zip -y freetype-2.10.0.zip libfreetype.*dylib
+```
 
 SDL2-2.0.14
 ==========
 
+```bash
 https://libsdl.org/release/SDL2-2.0.7.tar.gz
 ./configure --prefix=/Users/lse/dev/Pharo/thirdparty/ && make install
 
 
 install_name_tool -id @executable_path/Plugins/libSDL2-2.0.0.dylib libSDL2-2.0.0.dylib
-
+```
 
 openssl-1.1.1k
 ==============
-https://www.openssl.org/source/openssl-1.1.1k.tar.gz
+
+```bash
+wget https://www.openssl.org/source/openssl-1.1.1k.tar.gz
 ./config --prefix=/Users/lse/dev/Pharo/thirdparty/ && make install
 
 install_name_tool -id @executable_path/Plugins/libcrypto.1.1.dylib libcrypto.1.1.dylib
@@ -71,22 +81,26 @@ install_name_tool -change /Users/lse/dev/Pharo/thirdparty/lib/libcrypto.1.1.dyli
 
 zip -y openssl-1.1.1k.zip libssl*dylib
 zip -y openssl-1.1.1k.zip libcry*dylib
+```
 
 libssh2-1.9.0
 =======
 
+```bash
 cmake . -DCMAKE_INSTALL_PREFIX:PATH=/Users/lse/dev/Pharo/thirdparty/ -DBUILD_SHARED_LIBS=ON
 make install
 
 install_name_tool -id @executable_path/Plugins/libssh2.1.0.1.dylib libssh2.1.0.1.dylib
 
 zip -y libssh2-1.9.0.zip libssh*dylib
+```
 
 libgit2-1.0.1
 =======
 
 TAG: v1.0.1
 
+```bash
 PKG_CONFIG_PATH="$PKG_CONFIG_PATH:/Users/lse/dev/Pharo/thirdparty/lib/pkgconfig" cmake . -DBUILD_CLAR=OFF  -DCMAKE_PREFIX_PATH=/Users/lse/dev/Pharo/thirdparty/ -DCMAKE_INSTALL_PREFIX:PATH=/Users/lse/dev/Pharo/thirdparty/ -DCMAKE_FIND_ROOT_PATH=/Users/lse/dev/Pharo/thirdparty/lib/ -DOPENSSL_SSL_LIBRARY=/Users/lse/dev/Pharo/thirdparty/lib/
 
 make install
@@ -95,3 +109,4 @@ install_name_tool -id @executable_path/Plugins/libgit2.1.0.1.dylib libgit2.1.0.1
 install_name_tool -change libssh2.1.dylib @executable_path/Plugins/libssh2.1.dylib libgit2.1.0.1.dylib
 
 zip -y libgit2-1.0.1.zip libgit2*dylib
+```
