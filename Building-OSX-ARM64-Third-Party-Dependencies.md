@@ -110,3 +110,18 @@ install_name_tool -change libssh2.1.dylib @executable_path/Plugins/libssh2.1.dyl
 
 zip -y libgit2-1.0.1.zip libgit2*dylib
 ```
+
+fontconfig-2.13.1
+=================
+
+```bash
+wget https://freedesktop.org/software/fontconfig/release/fontconfig-2.13.1.tar.gz
+
+PKG_CONFIG_PATH="$PKG_CONFIG_PATH:/Users/lse/dev/Pharo/thirdparty/lib/pkgconfig" ./configure --prefix=/Users/lse/dev/Pharo/thirdparty/
+
+make install
+
+install_name_tool -id @executable_path/Plugins/libfontconfig.1.dylib libfontconfig.1.dylib
+
+zip -y fontconfig-2.13.1.zip 
+```
