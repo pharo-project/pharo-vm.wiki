@@ -48,6 +48,12 @@ cd freetype-2.10.0
 SDL2-2.0.14
 ===========
 ```
+sudo apt-get install libx11-dev \
+libgl1-mesa-dev \
+libxext-dev
+```
+
+```
 cd /home/osboxes/dev/thirdParty-arm64
 wget https://libsdl.org/release/SDL2-2.0.7.tar.gz
 tar xvfz SDL2-2.0.7.tar.gz
