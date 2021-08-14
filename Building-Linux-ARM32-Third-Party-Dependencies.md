@@ -40,6 +40,13 @@ wget https://download.savannah.gnu.org/releases/freetype/freetype-2.10.0.tar.gz
 
 SDL2-2.0.14
 ===========
+
+```
+sudo apt-get install libx11-dev \
+libgl1-mesa-dev \
+libxext-dev
+```
+
 ```
 wget https://libsdl.org/release/SDL2-2.0.7.tar.gz
 ./configure --prefix=/home/osboxes/dev/thirdParty-arm32/ && make install
@@ -88,7 +95,7 @@ zip -y zlib-1.2.11.zip libz.so*
 zip -y libssh2-1.9.0.zip libssh2.so*
 zip -y libgit2-1.0.1.zip libgit2.so*
 
-zip -y SDL2-2.0.14.zip
+zip -y SDL2-2.0.14.zip libSDL*.so*
 
 zip -y freetype-2.10.0.zip libfreetype.so*
 zip -y pixman-0.40.0.zip libpixman-1.so*
