@@ -118,7 +118,7 @@ zip -y zlib-1.2.11.zip libz.so*
 zip -y libssh2-1.9.0.zip libssh2.so*
 zip -y libgit2-1.0.1.zip libgit2.so*
 
-zip -y SDL2-2.0.14.zip
+zip -y SDL2-2.0.14.zip libSDL2*.so*
 
 zip -y freetype-2.10.0.zip libfreetype.so*
 zip -y pixman-0.40.0.zip libpixman-1.so*
