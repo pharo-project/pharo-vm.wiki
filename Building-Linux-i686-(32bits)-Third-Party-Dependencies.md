@@ -1,8 +1,8 @@
 # Dependencies
 
 ```
-sudo apt-get install libc6-dev:i386 libgcc-9-dev:i386 gcc-i686-linux-gnu g++-i686-linux-gnu uuid-dev:i386 
-libsdl-dev:i386
+ sudo apt-get install libc6-dev:i386 libgcc-9-dev:i386 gcc-i686-linux-gnu g++-i686-linux-gnu uuid-dev:i386 
+libsdl-dev:i386 libssl-dev:i386
 ```
 
 # openssl-1.1.1k
@@ -49,7 +49,7 @@ git clone https://github.com/libgit2/libgit2.git
 cd libgit2
 git checkout v1.0.1
 
-PKG_CONFIG_PATH="$PKG_CONFIG_PATH:/home/osboxes/dev/thirdParty-i686/lib/pkgconfig" cmake . -DBUILD_CLAR=OFF -DCMAKE_TOOLCHAIN_FILE=/home/osboxes/dev/git-repos/pharo-vm/cmake/toolchains/i686-Linux.toolchain -DCMAKE_PREFIX_PATH=/home/osboxes/dev/thirdParty-i686/ -DCMAKE_INSTALL_PREFIX:PATH=/home/osboxes/dev/thirdParty-i686/ -DCMAKE_FIND_ROOT_PATH=/home/osboxes/dev/thirdParty-i686/lib/ -DOPENSSL_SSL_LIBRARY=/home/osboxes/dev/thirdParty-i686/lib/
+PKG_CONFIG_PATH="$PKG_CONFIG_PATH:/home/osboxes/dev/thirdParty-i686/lib/pkgconfig" cmake . -DBUILD_CLAR=OFF -DCMAKE_TOOLCHAIN_FILE=/home/osboxes/dev/git-repos/pharo-vm/cmake/toolchains/i686-Linux.toolchain -DCMAKE_PREFIX_PATH=/home/osboxes/dev/thirdParty-i686/ -DCMAKE_INSTALL_PREFIX:PATH=/home/osboxes/dev/thirdParty-i686/
 
 make install
 ```
