@@ -75,7 +75,7 @@ The current status can be found in the [following branch](https://github.com/gui
 
 - We should internalize it at the beginning of the function
 - If we inline a method, we should replace the localizable variables by their localized versions
-- We should externalize it at the beginning of the function
+- We should externalize it at the return of the function
 - Wrapping non-inlined calls
   Scenario)
 ```smalltalk
