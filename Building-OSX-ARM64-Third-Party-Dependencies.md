@@ -60,7 +60,7 @@ SDL2-2.0.14
 ==========
 
 ```bash
-https://libsdl.org/release/SDL2-2.0.7.tar.gz
+https://libsdl.org/release/SDL2-2.0.14.tar.gz
 ./configure --prefix=/Users/lse/dev/Pharo/thirdparty/ && make install
 
 
