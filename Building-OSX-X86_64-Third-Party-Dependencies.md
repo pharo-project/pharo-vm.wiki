@@ -1,3 +1,5 @@
+Note: Replace ```/Users/admin/dev/Pharo/thirdparty/Darwin-x86_64/``` with the path to use as fakeroot during the building. So the building does not affect the building system and performs a clean build.
+
 SDL2-2.0.18
 ===========
 
@@ -16,4 +18,4 @@ install_name_tool -id @executable_path/Plugins/libSDL2-2.0.0.dylib libSDL2-2.0.0
 zip -y SDL2-2.0.18.zip libSDL2*.dylib
 ```
 
-**More dependencies to come***
+**More dependencies to come**
