@@ -36,9 +36,7 @@ The class `StackInterpreterSimulator` launches the non-JIT simulation while `Cog
 InterpreterStackPages initialize.
 options := {
     #ObjectMemory -> #Spur64BitCoMemoryManager.
-    #BytesPerWord -> 8.
-    #MULTIPLEBYTECODESETS -> true.
-    #bytecodeTableInitializer -> #initializeBytecodeTableForSqueakV3PlusClosuresSistaV1Hybrid.
+    #BytesPerWord -> 8
 } asDictionary.
 
 c := StackInterpreterSimulator newWithOptions: options.
@@ -51,9 +49,7 @@ InterpreterStackPages initialize.
 options := {
     #ObjectMemory -> #Spur64BitCoMemoryManager.
     #ISA -> #aarch64.
-    #BytesPerWord -> 8.
-    #MULTIPLEBYTECODESETS -> true.
-    #bytecodeTableInitializer -> #initializeBytecodeTableForSqueakV3PlusClosuresSistaV1Hybrid.
+    #BytesPerWord -> 8
 } asDictionary.
 
 c := CogVMSimulator newWithOptions: options.
