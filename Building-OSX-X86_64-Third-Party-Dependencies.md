@@ -5,13 +5,13 @@ SDL2-2.0.18
 
 ```bash
 wget https://libsdl.org/release/SDL2-2.0.18.tar.gz
-
+export LIB_SDL_FAKEROOT=/Users/admin/dev/Pharo/thirdparty/Darwin-x86_64/
 tar xvfz SDL2-2.0.18.tar.gz
 cd SDL2-2.0.18
 
-./configure --prefix=/Users/admin/dev/Pharo/thirdparty/Darwin-x86_64/ && make install
+./configure --prefix=$LIB_SDL_FAKEROOT && make install
 
-cd ../lib
+cd $LIB_SDL_FAKEROOT/lib
 
 install_name_tool -id @executable_path/Plugins/libSDL2-2.0.0.dylib libSDL2-2.0.0.dylib
 
