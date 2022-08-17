@@ -1,5 +1,4 @@
-pixman-0.40.0
-=============
+# pixman-0.40.0
 
 ```bash
 ./configure --prefix=/Users/lse/dev/Pharo/thirdparty/ && make install
@@ -9,8 +8,7 @@ install_name_tool -id @executable_path/Plugins/libpixman-1.0.40.0.dylib libpixma
 zip -y pixman-0.40.0.zip libpixman-1*.dylib
 ```
 
-libpng-1.6.37
-=============
+# libpng-1.6.37
 
 ```bash
 ./configure --prefix=/Users/lse/dev/Pharo/thirdparty/ && make install
@@ -20,8 +18,8 @@ install_name_tool -id @executable_path/Plugins/libpng16.16.dylib libpng16.16.dyl
 zip -y libpng-1.6.37.zip libpng*.dylib
 ```
 
-cairo-1.16.0
-============
+# cairo-1.16.0
+
 
 ```bash
 ./configure --prefix=/Users/lse/dev/Pharo/thirdparty/ && make install
@@ -40,8 +38,7 @@ install_name_tool -change /opt/homebrew/opt/libpng/lib/libpng16.16.dylib @execut
 zip -y cairo-1.16.0.zip libcairo.*dylib
 ```
 
-freetype-2.10.0
-===============
+# freetype-2.10.0
 
 ```bash
 wget https://download.savannah.gnu.org/releases/freetype/freetype-2.10.0.tar.gz
@@ -56,8 +53,7 @@ install_name_tool -change /opt/homebrew/opt/libpng/lib/libpng16.16.dylib @execut
 zip -y freetype-2.10.0.zip libfreetype.*dylib
 ```
 
-SDL2-2.0.14
-==========
+# SDL2-2.0.14
 
 ```bash
 https://libsdl.org/release/SDL2-2.0.14.tar.gz
@@ -67,8 +63,7 @@ https://libsdl.org/release/SDL2-2.0.14.tar.gz
 install_name_tool -id @executable_path/Plugins/libSDL2-2.0.0.dylib libSDL2-2.0.0.dylib
 ```
 
-openssl-1.1.1k
-==============
+# openssl-1.1.1k
 
 ### Download sources
 
@@ -200,8 +195,7 @@ install_name_tool -change libssh2.1.dylib @executable_path/Plugins/libssh2.1.dyl
 zip -y libgit2-1.0.1.zip libgit2*dylib
 ```
 
-fontconfig-2.13.1
-=================
+# fontconfig-2.13.1
 
 ```bash
 wget https://freedesktop.org/software/fontconfig/release/fontconfig-2.13.1.tar.gz
