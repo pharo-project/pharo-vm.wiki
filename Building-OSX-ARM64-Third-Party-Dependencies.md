@@ -70,10 +70,23 @@ install_name_tool -id @executable_path/Plugins/libSDL2-2.0.0.dylib libSDL2-2.0.0
 openssl-1.1.1k
 ==============
 
-```bash
-wget https://www.openssl.org/source/openssl-1.1.1k.tar.gz
-./config --prefix=/Users/lse/dev/Pharo/thirdparty/ && make install
+### Download sources
 
+```bash
+mkdir ssl
+cd ssl
+wget https://www.openssl.org/source/openssl-1.1.1k.tar.gz
+tar -xvf openssl-1.1.1k.tar.gz
+cd openssl-1.1.1k
+```
+### Compile
+
+```bash
+./config --prefix=/Users/lse/dev/Pharo/thirdparty/ && make install
+```
+### Fix RPaths and package zip
+
+```bash
 install_name_tool -id @executable_path/Plugins/libcrypto.1.1.dylib libcrypto.1.1.dylib
 
 install_name_tool -id @executable_path/Plugins/libssl.1.1.dylib libssl.1.1.dylib
@@ -83,8 +96,18 @@ zip -y openssl-1.1.1k.zip libssl*dylib
 zip -y openssl-1.1.1k.zip libcry*dylib
 ```
 
-libssh2-1.9.0
-=======
+## Check with otool -L
+
+```bash
+otool -L libssl.1.1.dylib
+libssl.1.1.dylib:
+	@executable_path/Plugins/libssl.1.1.dylib (compatibility version 1.1.0, current version 1.1.0)
+	@executable_path/Plugins/libcrypto.1.1.dylib (compatibility version 1.1.0, current version 1.1.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1311.100.3)
+```
+
+# libssh2-1.9.0
+
 
 ```bash
 cmake . -DCMAKE_INSTALL_PREFIX:PATH=/Users/lse/dev/Pharo/thirdparty/ -DBUILD_SHARED_LIBS=ON
@@ -95,8 +118,8 @@ install_name_tool -id @executable_path/Plugins/libssh2.1.0.1.dylib libssh2.1.0.1
 zip -y libssh2-1.9.0.zip libssh*dylib
 ```
 
-libgit2-1.0.1
-=======
+# libgit2-1.0.1
+
 
 TAG: v1.0.1
 
