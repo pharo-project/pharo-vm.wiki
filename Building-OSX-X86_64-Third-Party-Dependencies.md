@@ -135,6 +135,60 @@ cd ../lib
 install_name_tool -id @executable_path/Plugins/libcairo.2.dylib libcairo.2.dylib
 ```
 
+openssl-1.1.1k
+==============
+
+```
+wget https://www.openssl.org/source/openssl-1.1.1k.tar.gz
+tar -xvf openssl-1.1.1k.tar.gz
+cd openssl-1.1.1k
+
+./config --prefix=/Users/admin/dev/Pharo/thirdparty/Darwin-x86_64 && make install
+
+cd ../lib
+
+install_name_tool -id @executable_path/Plugins/libcrypto.1.1.dylib libcrypto.1.1.dylib
+install_name_tool -id @executable_path/Plugins/libssl.1.1.dylib libssl.1.1.dylib
+
+install_name_tool -change /Users/admin/dev/Pharo/thirdparty/Darwin-x86_64/lib/libcrypto.1.1.dylib @executable_path/Plugins/libcrypto.1.1.dylib libssl.1.1.dylib
+
+```
+
+libssh2-1.9.0
+=============
+
+```
+git clone git@github.com:libssh2/libssh2.git
+cd libssh2
+git checkout libssh2-1.9.0 
+cd ..
+
+
+cmake . -DCMAKE_INSTALL_PREFIX:PATH=/Users/admin/dev/Pharo/thirdparty/Darwin-x86_64 -DCMAKE_PREFIX_PATH=/Users/admin/dev/Pharo/thirdparty/Darwin-x86_64/ -DBUILD_SHARED_LIBS=ON
+make install
+
+install_name_tool -id @executable_path/Plugins/libssh2.1.0.1.dylib libssh2.1.0.1.dylib
+
+```
+
+libgit2-1.4.4
+=============
+
+```
+git clone git@github.com:libgit2/libgit2.git
+cd libgit2
+git checkout v1.4.4 
+cd ..
+
+cmake -S libgit2 -B buildLibgit2 -DUSE_SSH=ON -DCMAKE_INSTALL_PREFIX:PATH=`pwd` -DCMAKE_PREFIX_PATH="`pwd`"
+cmake --build buildLibgit2 --target install
+
+cd lib
+install_name_tool -id @executable_path/Plugins/libgit2.1.4.4.dylib libgit2.1.4.4.dylib
+install_name_tool -change libssh2.1.dylib @executable_path/Plugins/libssh2.1.dylib libgit2.1.4.4.dylib
+
+```
+
 Build Bundles
 =============
 
@@ -147,6 +201,11 @@ zip -y freetype-2.10.0.zip libfreetype.*dylib
 zip -y fontconfig-2.13.1.zip libfontconfig*.dylib
 zip -y pixman-0.40.0.zip libpixman*.dylib
 zip -y cairo-1.16.0.zip libcairo.*dylib
+
+zip -y openssl-1.1.1k.zip libssl*dylib
+zip -y openssl-1.1.1k.zip libcry*dylib
+zip -y libssh2-1.9.0.zip libssh*dylib
+zip -y libgit2-1.4.4.zip libgit2*dylib
 ```
 
 **More dependencies to come**
