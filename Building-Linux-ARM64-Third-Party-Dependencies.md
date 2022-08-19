@@ -134,6 +134,7 @@ zip -y openssl-1.1.1k.zip libssl.so* libcrypto.so*
 zip -y zlib-1.2.11.zip libz.so*
 zip -y libssh2-1.9.0.zip libssh2.so*
 zip -y libgit2-1.0.1.zip libgit2.so*
+zip -y libgit2-1.4.4.zip libgit2.so*
 
 zip -y SDL2-2.0.14.zip libSDL*.so*
 
