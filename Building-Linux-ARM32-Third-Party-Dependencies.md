@@ -31,6 +31,21 @@ PKG_CONFIG_PATH="$PKG_CONFIG_PATH:/home/osboxes/dev/thirdParty-arm32/lib/pkgconf
 make install
 ```
 
+libgit2-1.4.4
+=============
+
+TAG v1.4.4
+```
+git clone https://github.com/libgit2/libgit2.git
+cd libgit2
+git checkout v1.4.4
+
+PKG_CONFIG_PATH="$PKG_CONFIG_PATH:/home/osboxes/dev/thirdParty-arm32/lib/pkgconfig" cmake . -DBUILD_TESTS=OFF -DUSE_SSH=ON  -DCMAKE_PREFIX_PATH=/home/osboxes/dev/thirdParty-arm32/ -DCMAKE_INSTALL_PREFIX:PATH=/home/osboxes/dev/thirdParty-arm32/ -DCMAKE_FIND_ROOT_PATH=/home/osboxes/dev/thirdParty-arm32/lib/ -DOPENSSL_SSL_LIBRARY=/home/osboxes/dev/thirdParty-arm32/lib/
+
+make install
+```
+
+
 freetype-2.10.0
 ===============
 ```
@@ -94,6 +109,7 @@ zip -y openssl-1.1.1k.zip libssl.so* libcrypto.so*
 zip -y zlib-1.2.11.zip libz.so*
 zip -y libssh2-1.9.0.zip libssh2.so*
 zip -y libgit2-1.0.1.zip libgit2.so*
+zip -y libgit2-1.4.4.zip libgit2.so*
 
 zip -y SDL2-2.0.14.zip libSDL*.so*
 
