@@ -9,6 +9,7 @@ This is a continuation of the work in Opensmalltak-VM.
 
 - [Different VM Configurations](PharoVM-Versions)
 - [Build Options](CMake-Configuration-Options)
+- [Development Flow](Dev-flow)
 
 ### Linux Build Information
 
