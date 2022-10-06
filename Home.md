@@ -39,5 +39,5 @@ This is a continuation of the work in Opensmalltak-VM.
 - [Slang](Slang)
 
 - [JIT compiler](JIT)
-- [Debugging - GDB]
+- [Debugging - GDB](gdb)
 - [Debugging Windows ARM64 builds with Visual Studio](Debugging-ARM64-on-Windows-with-Visual-Studio)
