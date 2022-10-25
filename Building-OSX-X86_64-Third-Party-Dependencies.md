@@ -107,24 +107,15 @@ wget https://download.savannah.gnu.org/releases/freetype/freetype-2.12.1.tar.gz
 tar xvfz freetype-2.12.1.tar.gz
 cd freetype-2.12.1
 
-mkdir build
-cd build
-
 LDFLAGS="-Z -L/usr/lib -F/Library/Frameworks -F/System/Library/Frameworks" \
 CFLAGS="-mmacosx-version-min=10.14 -Werror=partial-availability" \
-PKG_CONFIG_PATH="$PKG_CONFIG_PATH:/Users/admin/dev/Pharo/thirdparty/Darwin-x86_64/lib/pkgconfig" cmake .. \
- -DBUILD_SHARED_LIBS:BOOL=true \
- -DCMAKE_DISABLE_FIND_PACKAGE_HarfBuzz=TRUE \
- -DCMAKE_DISABLE_FIND_PACKAGE_BrotliDec=TRUE \
- -DCMAKE_PREFIX_PATH=/Users/admin/dev/Pharo/thirdparty/Darwin-x86_64/ \
- -DCMAKE_INSTALL_PREFIX:PATH=/Users/admin/dev/Pharo/thirdparty/Darwin-x86_64/
+PKG_CONFIG_PATH="$PKG_CONFIG_PATH:/Users/admin/dev/Pharo/thirdparty/Darwin-x86_64/lib/pkgconfig" \
+./configure --prefix=/Users/admin/dev/Pharo/thirdparty/Darwin-x86_64/ --enable-freetype-config --without-harfbuzz --without-brotli
 
 make install
 
-cd ../lib
-
-install_name_tool -id @executable_path/Plugins/libfreetype.6.dylib libfreetype.6.18.3.dylib
-install_name_tool -change @rpath/libpng16.18.dylib @executable_path/Plugins/libpng16.18.dylib libfreetype.6.18.3.dylib
+install_name_tool -id @executable_path/Plugins/libfreetype.6.dylib libfreetype.6.dylib
+install_name_tool -change @rpath/libpng16.16.dylib @executable_path/Plugins/libpng16.16.dylib libfreetype.6.dylib
 
 zip -y freetype-2.12.1.zip libfreetype.*dylib
 ```
