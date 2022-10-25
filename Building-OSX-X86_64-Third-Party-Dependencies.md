@@ -211,6 +211,7 @@ make install
 
 cd ../lib
 install_name_tool -id @executable_path/Plugins/libcairo.2.dylib libcairo.2.dylib
+install_name_tool -change @rpath/libpng16.16.dylib @executable_path/Plugins/libpng16.16.dylib libcairo.2.dylib
 
 zip -y cairo-1.17.4.zip libcairo.*dylib
 
