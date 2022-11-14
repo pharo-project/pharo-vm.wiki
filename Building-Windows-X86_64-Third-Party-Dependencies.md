@@ -1,5 +1,6 @@
 To build the dependencies is recommended to use a MSYS with MINGW64 environment. Then install the following packages.
 
+```bash
 pacman -S mingw-w64-x86_64-toolchain
 pacman -S make
 pacman -S zip
@@ -11,6 +12,7 @@ pacman -S libtool
 pacman -S gperf
 
 BUILD_DIR=/home/pablo/thirdParty
+```
 
 SDL2-2.24.1
 ===========
