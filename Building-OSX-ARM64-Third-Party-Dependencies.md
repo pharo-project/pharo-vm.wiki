@@ -1,30 +1,160 @@
-# pixman-0.40.0
+BUILD_DIR=/Users/admin/dev/Pharo/thirdparty/Darwin-arm64
+
+SDL2-2.0.14
+===========
 
 ```bash
-./configure --prefix=/Users/lse/dev/Pharo/thirdparty/ && make install
+https://libsdl.org/release/SDL2-2.0.14.tar.gz
+./configure --prefix=${BUILD_DIR}/ && make install
 
-cd /Users/lse/dev/Pharo/thirdparty/lib
-install_name_tool -id @executable_path/Plugins/libpixman-1.0.40.0.dylib libpixman-1.0.40.0.dylib
-zip -y pixman-0.40.0.zip libpixman-1*.dylib
+
+install_name_tool -id @executable_path/Plugins/libSDL2-2.0.0.dylib libSDL2-2.0.0.dylib
 ```
 
-# libpng-1.6.37
+
+SDL2-2.24.1
+===========
 
 ```bash
-./configure --prefix=/Users/lse/dev/Pharo/thirdparty/ && make install
+wget https://libsdl.org/release/SDL2-2.24.1.tar.gz
 
-cd /Users/lse/dev/Pharo/thirdparty/lib
-install_name_tool -id @executable_path/Plugins/libpng16.16.dylib libpng16.16.dylib
+tar xvfz SDL2-2.24.1.tar.gz
+cd SDL2-2.24.1
+
+PATH="${BUILD_DIR}/bin:$PATH" \
+LDFLAGS="-Z -L/usr/lib -F/Library/Frameworks -F/System/Library/Frameworks" \
+MACOSX_DEPLOYMENT_TARGET=11.0 \
+PKG_CONFIG_PATH="$PKG_CONFIG_PATH:${BUILD_DIR}/lib/pkgconfig" \
+./configure --prefix=${BUILD_DIR}/ 
+
+make install
+
+cd ${BUILD_DIR}/lib
+
+install_name_tool -id @executable_path/Plugins/libSDL2-2.0.0.dylib libSDL2-2.0.0.dylib
+
+zip -y SDL2-2.24.1.zip libSDL2*.dylib
+``
+
+pixman-0.40.0
+=============
+
+```bash
+wget https://www.cairographics.org/releases/pixman-0.40.0.tar.gz
+tar xvfz pixman-0.40.0.tar.gz
+
+cd pixman-0.40.0
+
+PATH="${BUILD_DIR}/bin:$PATH" \
+LDFLAGS="-Z -L/usr/lib -F/Library/Frameworks -F/System/Library/Frameworks" \
+MACOSX_DEPLOYMENT_TARGET=11.0 \
+PKG_CONFIG_PATH="$PKG_CONFIG_PATH:${BUILD_DIR}/lib/pkgconfig" \
+./configure --prefix=${BUILD_DIR}/ 
+
+make install
+
+cd ${BUILD_DIR}/lib
+install_name_tool -id @executable_path/Plugins/libpixman-1.0.dylib libpixman-1.0.40.0.dylib
+
+zip -y pixman-0.40.0.zip libpixman*.dylib
+```
+libpng-1.6.37
+=============
+
+```bash
+cd ${BUILD_DIR}
+wget https://download.sourceforge.net/libpng/libpng-1.6.37.tar.gz
+tar xvfz libpng-1.6.37.tar.gz
+cd libpng-1.6.37
+
+PATH="${BUILD_DIR}/bin:$PATH" \
+LDFLAGS="-Z -L/usr/lib -F/Library/Frameworks -F/System/Library/Frameworks" \
+MACOSX_DEPLOYMENT_TARGET=11.0 \
+PKG_CONFIG_PATH="$PKG_CONFIG_PATH:${BUILD_DIR}/lib/pkgconfig" \
+cmake . -DCMAKE_PREFIX_PATH=${BUILD_DIR}/ -DCMAKE_INSTALL_PREFIX:PATH=${BUILD_DIR}/ -DPNG_ARM_NEON=on
+
+make install
+
+cd ${BUILD_DIR}/lib
+
+install_name_tool -id @executable_path/Plugins/libpng16.16.dylib libpng16.16.37.0.dylib
+
 zip -y libpng-1.6.37.zip libpng*.dylib
 ```
 
-# cairo-1.16.0
+freetype-2.10.0
+===============
+
+```bash
+wget https://download.savannah.gnu.org/releases/freetype/freetype-2.10.0.tar.gz
+./configure --prefix=${BUILD_DIR}/ && make install
+
+cd ${BUILD_DIR}/lib
+
+install_name_tool -id @executable_path/Plugins/libfreetype.6.dylib libfreetype.6.dylib
+
+install_name_tool -change /opt/homebrew/opt/libpng/lib/libpng16.16.dylib @executable_path/Plugins/libpng16.16.dylib libfreetype.6.dylib
+
+zip -y freetype-2.10.0.zip libfreetype.*dylib
+```
+
+freetype-2.12.1
+===============
+
+```bash
+wget https://download.savannah.gnu.org/releases/freetype/freetype-2.12.1.tar.gz
+tar xvfz freetype-2.12.1.tar.gz
+cd freetype-2.12.1
+
+PATH="${BUILD_DIR}/bin:$PATH" \
+LDFLAGS="-Z -L/usr/lib -F/Library/Frameworks -F/System/Library/Frameworks" \
+MACOSX_DEPLOYMENT_TARGET=11.0 \
+PKG_CONFIG_PATH="$PKG_CONFIG_PATH:${BUILD_DIR}/lib/pkgconfig" \
+./configure --prefix=${BUILD_DIR} --enable-freetype-config --without-harfbuzz --without-brotli
+
+make install
+
+cd ${BUILD_DIR}/lib
+
+install_name_tool -id @executable_path/Plugins/libfreetype.6.dylib libfreetype.6.dylib
+install_name_tool -change @rpath/libpng16.16.dylib @executable_path/Plugins/libpng16.16.dylib libfreetype.6.dylib
+
+zip -y freetype-2.12.1.zip libfreetype.*dylib
+```
+
+fontconfig-2.13.1
+==================
+
+```bash
+wget https://freedesktop.org/software/fontconfig/release/fontconfig-2.13.1.tar.gz
+tar xvfz fontconfig-2.13.1.tar.gz
+cd fontconfig-2.13.1
+
+PATH="${BUILD_DIR}/bin:$PATH" \
+LDFLAGS="-Z -L/usr/lib -F/Library/Frameworks -F/System/Library/Frameworks" \
+MACOSX_DEPLOYMENT_TARGET=11.0 \
+PKG_CONFIG_PATH="$PKG_CONFIG_PATH:${BUILD_DIR}/lib/pkgconfig" \
+./configure \
+--prefix=${BUILD_DIR}/ --disable-docs
+
+make install RUN_FC_CACHE_TEST=false
+
+cd ${BUILD_DIR}/lib
+
+install_name_tool -id @executable_path/Plugins/libfontconfig.1.dylib libfontconfig.1.dylib
+
+zip -y fontconfig-2.13.1.zip libfontconfig*.dylib
+```
+
+
+cairo-1.16.0
+============
 
 
 ```bash
-./configure --prefix=/Users/lse/dev/Pharo/thirdparty/ && make install
+./configure --prefix=${BUILD_DIR}/ && make install
 
-cd /Users/lse/dev/Pharo/thirdparty/lib
+cd ${BUILD_DIR}/lib
 install_name_tool -id @executable_path/Plugins/libcairo.2.dylib libcairo.2.dylib
 
 install_name_tool -change /opt/homebrew/opt/pixman/lib/libpixman-1.0.dylib @executable_path/Plugins/libpixman-1.0.dylib libcairo.2.dylib
@@ -38,29 +168,57 @@ install_name_tool -change /opt/homebrew/opt/libpng/lib/libpng16.16.dylib @execut
 zip -y cairo-1.16.0.zip libcairo.*dylib
 ```
 
-# freetype-2.10.0
+cairo-1.17.4
+============
 
 ```bash
-wget https://download.savannah.gnu.org/releases/freetype/freetype-2.10.0.tar.gz
-./configure --prefix=/Users/lse/dev/Pharo/thirdparty/ && make install
 
-cd /Users/lse/dev/Pharo/thirdparty/lib
+wget https://cairographics.org/snapshots/cairo-1.17.4.tar.xz
+tar xvf cairo-1.17.4.tar.xz
+cd cairo-1.17.4
 
-install_name_tool -id @executable_path/Plugins/libfreetype.6.dylib libfreetype.6.dylib
+PATH="${BUILD_DIR}/bin:$PATH" \
+MACOSX_DEPLOYMENT_TARGET=11.0 \
+LDFLAGS="-Z -L/usr/lib -F/Library/Frameworks -F/System/Library/Frameworks" \
+PKG_CONFIG_PATH="$PKG_CONFIG_PATH:${BUILD_DIR}/lib/pkgconfig" \
+./configure --prefix=${BUILD_DIR}/ --disable-xlib --disable-xcb
 
-install_name_tool -change /opt/homebrew/opt/libpng/lib/libpng16.16.dylib @executable_path/Plugins/libpng16.16.dylib libfreetype.6.dylib
+make install
 
-zip -y freetype-2.10.0.zip libfreetype.*dylib
+cd ${BUILD_DIR}/lib
+install_name_tool -id @executable_path/Plugins/libcairo.2.dylib libcairo.2.dylib
+install_name_tool -change @rpath/libpng16.16.dylib @executable_path/Plugins/libpng16.16.dylib libcairo.2.dylib
+
+zip -y cairo-1.17.4.zip libcairo.*dylib
+
 ```
 
-# SDL2-2.0.14
+harfbuzz-5.3.1
+==============
 
-```bash
-https://libsdl.org/release/SDL2-2.0.14.tar.gz
-./configure --prefix=/Users/lse/dev/Pharo/thirdparty/ && make install
+```
+HARFBUZZ_VERSION=5.3.1
+HARFBUZZ_FILENAME=harfbuzz-${HARFBUZZ_VERSION}
 
+wget https://github.com/harfbuzz/harfbuzz/releases/download/${HARFBUZZ_VERSION}/${HARFBUZZ_FILENAME}.tar.xz
 
-install_name_tool -id @executable_path/Plugins/libSDL2-2.0.0.dylib libSDL2-2.0.0.dylib
+tar xvf ${HARFBUZZ_FILENAME}.tar.xz
+
+cd ${HARFBUZZ_FILENAME}
+
+PATH="${BUILD_DIR}/bin:$PATH" \
+MACOSX_DEPLOYMENT_TARGET=11.0 \
+LDFLAGS="-Z -L/usr/lib -F/Library/Frameworks -F/System/Library/Frameworks" \
+PKG_CONFIG_PATH="$PKG_CONFIG_PATH:${BUILD_DIR}/lib/pkgconfig" \
+./configure --prefix=${BUILD_DIR} --with-glib=no --with-icu-no
+
+make install
+
+cd ${BUILD_DIR}/lib
+
+install_name_tool -id @executable_path/Plugins/libharfbuzz.0.dylib libharfbuzz.0.dylib
+
+zip -y harfbuzz-5.3.1.zip libharfbuzz.*dylib
 ```
 
 # openssl-1.1.1k
@@ -77,7 +235,7 @@ cd openssl-1.1.1k
 ### Compile
 
 ```bash
-./config --prefix=/Users/lse/dev/Pharo/thirdparty/ && make install
+./config --prefix=${BUILD_DIR}/ && make install
 ```
 ### Fix RPaths and package zip
 
@@ -85,7 +243,7 @@ cd openssl-1.1.1k
 install_name_tool -id @executable_path/Plugins/libcrypto.1.1.dylib libcrypto.1.1.dylib
 
 install_name_tool -id @executable_path/Plugins/libssl.1.1.dylib libssl.1.1.dylib
-install_name_tool -change /Users/lse/dev/Pharo/thirdparty/lib/libcrypto.1.1.dylib @executable_path/Plugins/libcrypto.1.1.dylib libssl.1.1.dylib
+install_name_tool -change ${BUILD_DIR}/lib/libcrypto.1.1.dylib @executable_path/Plugins/libcrypto.1.1.dylib libssl.1.1.dylib
 
 zip -y openssl-1.1.1k.zip libssl*dylib
 zip -y openssl-1.1.1k.zip libcry*dylib
@@ -114,7 +272,7 @@ cd ..
 
 ### Compile
 ```bash
-cmake . -DCMAKE_INSTALL_PREFIX:PATH=/Users/lse/dev/Pharo/thirdparty/ -DBUILD_SHARED_LIBS=ON
+cmake . -DCMAKE_INSTALL_PREFIX:PATH=${BUILD_DIR}/ -DBUILD_SHARED_LIBS=ON
 make install
 ```
 
@@ -185,7 +343,7 @@ libgit2.1.4.4.dylib:
 TAG: v1.0.1
 
 ```bash
-PKG_CONFIG_PATH="$PKG_CONFIG_PATH:/Users/lse/dev/Pharo/thirdparty/lib/pkgconfig" cmake . -DBUILD_CLAR=OFF  -DCMAKE_PREFIX_PATH=/Users/lse/dev/Pharo/thirdparty/ -DCMAKE_INSTALL_PREFIX:PATH=/Users/lse/dev/Pharo/thirdparty/ -DCMAKE_FIND_ROOT_PATH=/Users/lse/dev/Pharo/thirdparty/lib/ -DOPENSSL_SSL_LIBRARY=/Users/lse/dev/Pharo/thirdparty/lib/
+PKG_CONFIG_PATH="$PKG_CONFIG_PATH:${BUILD_DIR}/lib/pkgconfig" cmake . -DBUILD_CLAR=OFF  -DCMAKE_PREFIX_PATH=${BUILD_DIR}/ -DCMAKE_INSTALL_PREFIX:PATH=${BUILD_DIR}/ -DCMAKE_FIND_ROOT_PATH=${BUILD_DIR}/lib/ -DOPENSSL_SSL_LIBRARY=${BUILD_DIR}/lib/
 
 make install
 
@@ -193,18 +351,4 @@ install_name_tool -id @executable_path/Plugins/libgit2.1.0.1.dylib libgit2.1.0.1
 install_name_tool -change libssh2.1.dylib @executable_path/Plugins/libssh2.1.dylib libgit2.1.0.1.dylib
 
 zip -y libgit2-1.0.1.zip libgit2*dylib
-```
-
-# fontconfig-2.13.1
-
-```bash
-wget https://freedesktop.org/software/fontconfig/release/fontconfig-2.13.1.tar.gz
-
-PKG_CONFIG_PATH="$PKG_CONFIG_PATH:/Users/lse/dev/Pharo/thirdparty/lib/pkgconfig" ./configure --prefix=/Users/lse/dev/Pharo/thirdparty/
-
-make install
-
-install_name_tool -id @executable_path/Plugins/libfontconfig.1.dylib libfontconfig.1.dylib
-
-zip -y fontconfig-2.13.1.zip 
 ```
