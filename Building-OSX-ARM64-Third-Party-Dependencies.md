@@ -34,7 +34,7 @@ cd ${BUILD_DIR}/lib
 install_name_tool -id @executable_path/Plugins/libSDL2-2.0.0.dylib libSDL2-2.0.0.dylib
 
 zip -y SDL2-2.24.1.zip libSDL2*.dylib
-``
+```
 
 pixman-0.40.0
 =============
