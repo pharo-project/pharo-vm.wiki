@@ -1,6 +1,3 @@
-To build the dependencies is recommended to use a MSYS with MINGW64 environment. Then install the following packages.
-
-```bash
 pacman -S mingw-w64-x86_64-toolchain
 pacman -S make
 pacman -S zip
@@ -10,9 +7,10 @@ pacman -S autoconf
 pacman -S automake
 pacman -S libtool
 pacman -S gperf
+pacman -S meson
+pacman -S mingw-w64-x86_64-meson
 
 BUILD_DIR=/home/pablo/thirdParty
-```
 
 SDL2-2.24.1
 ===========
@@ -203,10 +201,20 @@ tar xvf harfbuzz-5.3.1.tar.xz
 
 cd harfbuzz-5.3.1
 
-PKG_CONFIG_PATH="${BUILD_DIR}/lib/pkgconfig" \
-./configure --prefix=${BUILD_DIR} --with-glib=no --with-icu=no
+mkdir build
 
-make install
+PKG_CONFIG_PATH="${BUILD_DIR}/lib/pkgconfig" \
+LDFLAGS="-L${BUILD_DIR}/lib -L${BUILD_DIR}/bin" \
+meson --prefix="${BUILD_DIR}" \
+--buildtype plain \
+--default-library=shared \
+-Dglib=disabled \
+-Dicu=disabled \
+-Dtests=disabled \
+.. 
+
+meson compile
+meson install 
 
 cd ${BUILD_DIR}/bin
 
