@@ -1,3 +1,4 @@
+```bash
 pacman -S mingw-w64-x86_64-toolchain
 pacman -S make
 pacman -S zip
@@ -11,6 +12,7 @@ pacman -S meson
 pacman -S mingw-w64-x86_64-meson
 
 BUILD_DIR=/home/pablo/thirdParty
+```
 
 SDL2-2.24.1
 ===========
