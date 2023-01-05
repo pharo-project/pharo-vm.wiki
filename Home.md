@@ -21,6 +21,7 @@ This is a continuation of the work in Opensmalltak-VM.
 - [Compiling in Manjaro ARM64](Compiling-in-Manjaro-ARM64)
 - [Compiling in Fedora](Compiling-in-Fedora)
 - [Compiling in Debian](Compiling-in-Debian)
+- [Compiling in Ubuntu/Mint](Compiling-in-Ubuntu)
 
 - [Compiling i686 third party dependencies](Building-Linux-i686-(32bits)-Third-Party-Dependencies)
 - [Compiling ARM64 third party dependencies](Building-Linux-ARM64-Third-Party-Dependencies)
