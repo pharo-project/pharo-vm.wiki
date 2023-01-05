@@ -20,6 +20,7 @@ This is a continuation of the work in Opensmalltak-VM.
 - [Cross Compiling ARM32 in Ubuntu](Crosscompiling-ARMv7-in-Ubuntu-for-Rasbian)
 - [Compiling in Manjaro ARM64](Compiling-in-Manjaro-ARM64)
 - [Compiling in Fedora](Compiling-in-Fedora)
+- [Compiling in Debian](Compiling-in-Debian)
 
 - [Compiling i686 third party dependencies](Building-Linux-i686-(32bits)-Third-Party-Dependencies)
 - [Compiling ARM64 third party dependencies](Building-Linux-ARM64-Third-Party-Dependencies)
