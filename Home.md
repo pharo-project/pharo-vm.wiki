@@ -13,12 +13,13 @@ This is a continuation of the work in Opensmalltak-VM.
 
 ### Linux Build Information
 
-- [Installing Pharo into Linux Distributions](Installing-Pharo-into-Linux-distributions)
 - [Open Build Service](Pharo-on-Open-Build-Service)
 
+- [Installing Pharo into Linux Distributions](Installing-Pharo-into-Linux-distributions)
 - [Cross Compiling ARM64 in Ubuntu](Crosscompiling-ARMv8-in-Ubuntu)
 - [Cross Compiling ARM32 in Ubuntu](Crosscompiling-ARMv7-in-Ubuntu-for-Rasbian)
 - [Compiling in Manjaro ARM64](Compiling-in-Manjaro-ARM64)
+- [Compiling in Fedora](Compiling-in-Fedora)
 
 - [Compiling i686 third party dependencies](Building-Linux-i686-(32bits)-Third-Party-Dependencies)
 - [Compiling ARM64 third party dependencies](Building-Linux-ARM64-Third-Party-Dependencies)
