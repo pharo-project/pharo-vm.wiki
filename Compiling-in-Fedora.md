@@ -1,3 +1,5 @@
+# Installing dependencies
+
 ## Fedora release 37 (Thirty Seven)
 
 Building the VM requires to install the following dependencies:
@@ -22,7 +24,7 @@ dnf -y install \
 	freetype-devel
 ```
 
-## Troubleshooting
+# Troubleshooting
 
 To compile libgit in Linux Fedora, it is needed to install libcurl and to create a symbolic link to alias such library with the name used by libGit. For doing so, it is required to do:
 
