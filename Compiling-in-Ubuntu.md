@@ -18,7 +18,7 @@ aptitude install \
 	libffi-dev
 ```
 
-# Ubuntu 20.04 and in Mint 20
+# Ubuntu 20.04 (Mint 20)
 
 Building the VM requires to install the following dependencies:
 
