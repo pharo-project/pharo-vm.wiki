@@ -4,9 +4,9 @@ This page explain several variants to build the VM on Windows and their nuances.
 
 - [Building in Windows (Using Cygwin)](#building-in-windows-using-cygwin)
 - [Building in Windows (using Visual Studio)](#building-in-windows-using-visual-studio)
-- [Building with Visual Studio 16 (2019) and CMake](#building-with-visual-studio-16-2019-and-cmake)
+  - [Building with Visual Studio 16 (2019) and CMake](#building-with-visual-studio-16-2019-and-cmake)
   - [Configure the Build](#configure-the-build)
-- [Microsoft's Clang-cl vs MSVC compiler](#microsoft's-clang-cl-vs-msvc-compiler)
+  - [Microsoft's Clang-cl vs MSVC compiler](#microsoft's-clang-cl-vs-msvc-compiler)
 - [Building for ARM64 on the Surface Pro X using Windows x86 emulation](#building-for-arm64-on-the-surface-pro-x-using-windows-x86-emulation)
 
 ## Building in Windows (Using Cygwin)
