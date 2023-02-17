@@ -26,7 +26,6 @@
       - [Compiling ARM32 third party dependencies](Building-Linux-ARM32-Third-Party-Dependencies)
   - [Troubleshooting](#troubleshooting)
 - [Developer documentation](#developer-documentation)
-- [Documentation](#documentation)
 - [How to contribute](How-to-contribute)
 
 # Introduction
