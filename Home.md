@@ -30,6 +30,7 @@ This is a continuation of the work in Opensmalltak-VM.
 ### OSX Build Information
 
 - [Compiling OSX third party dependencies](Building-OSX-ARM64-Third-Party-Dependencies)
+- [Building in OSX](Building-in-OSX)
 
 ### Windows Build Information
 
