@@ -3,7 +3,7 @@ This page explain several variants to build the VM on Windows and their nuances.
 # Table of Contents
 
 - [Building in Windows (Using Cygwin)](#building-in-windows-(using-cygwin))
-- [Building in Windows (using Visual Studio)](#building-in-wndows-(using-visual-studio))
+- [Building in Windows (using Visual Studio)](#building-in-windows-\(using-visual-studio\))
 - [Building with Visual Studio 16 (2019) and CMake](#building-with-visual-studio-16-(2019)-and-cmake)
   - [Configure the Build](#configure-the-build)
 - [Microsoft's Clang-cl vs MSVC compiler](#microsoft's-clang-cl-vs-msvc-compiler)
