@@ -36,3 +36,36 @@ The accepted flavours for the moment are as follows:
 - *CoInterpreterWithQueueFFI*: VM with JIT + Queue Based FFI callouts (non-blocking) and callbacks
 
 All of them have Spur as the memory model. 
+
+By default the cmake build will build a CogVM, that is, a VM configuration with JIT compilation. Our cmake configuration accepts a `FLAVOUR` argument to specify different vm flavours to build, which you can use as follows:
+
+`cmake -DFLAVOUR=[your flavour] .`
+
+The accepted flavours for the moment are as follows:
+- *CoInterpreterWithQueueFFI*: VM including JIT
+- *StackVM*: VM with context to native stack mapping, without JI
+
+## Source Directory Structure
+
+The headless mode is developed on top of code of the Cog branch of Opensmalltalk-vm.
+The code that is used without changes is stored in the *extracted* directory. 
+This allows us to easy integrate changes from and to the Cog branch.
+
+The code that has been specially created or modified for this branch is stored in *src* / *include* and *plugins*.
+
+- smalltalksrc: includes the tonel repository with the code in Slang.
+- generated: here VMMaker will generate the VM code.
+- includes: All non generated includes required by headless mode
+- src: All non generated code required by headless mode.
+- extracted: This code is literally the same code base used in the normal OpenSmalltalk-VM build.
+- plugins: The code of the different plugins developed for headless mode.
+
+## Editing the VM code in your image
+
+You can load the Pharo code of the VM using Pharo's git client Iceberg.
+You can do so by cloning directly this repository from Iceberg, or by adding an already existing clone to it.
+
+Alternatively, if you're building the VM using the instructions above, the build process does already generate a Pharo image with the VM code loaded. You'll find such Image in the `build/vmmaker` directory inside your build directory.
+
+
+
