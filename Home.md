@@ -13,7 +13,6 @@
       - [Compiling OSX third party dependencies](Building-OSX-ARM64-Third-Party-Dependencies)
       - [Building in OSX](Building-in-OSX)
     - Linux Build Information
-      - [Building in Linux](#building-in-linux)
       - [Open Build Service](Pharo-on-Open-Build-Service)
       - [Installing Pharo into Linux Distributions](Installing-Pharo-into-Linux-distributions)
       - [Cross Compiling ARM64 in Ubuntu](Crosscompiling-ARMv8-in-Ubuntu)
