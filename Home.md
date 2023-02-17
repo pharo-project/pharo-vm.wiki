@@ -25,6 +25,7 @@
       - [Compiling i686 third party dependencies](Building-Linux-i686-(32bits)-Third-Party-Dependencies)
       - [Compiling ARM64 third party dependencies](Building-Linux-ARM64-Third-Party-Dependencies)
       - [Compiling ARM32 third party dependencies](Building-Linux-ARM32-Third-Party-Dependencies)
+  - [Troubleshooting](#troubleshooting)
 - [Developer documentation](#developer-documentation)
 - [Documentation](#documentation)
 - [How to contribute](How-to-contribute)
@@ -34,7 +35,17 @@
 Welcome to the Pharo VM wiki!
 This is a continuation of the work in Opensmalltak-VM.
 
-## Developer documentation
+# Troubleshooting
+
+In case of problems with the build, please tell us including the following things: 
+
+- Command executed
+- CMakeFiles/CMakeOutput.log
+- CMakeFiles/CMakeError.log
+- CMakeCache.txt
+- If you are using windows, please include the output of ```cygcheck -s ```
+
+# Developer documentation
 
 - [Simulation Environment](Simulation-Environment)
 - [Slang](Slang)
