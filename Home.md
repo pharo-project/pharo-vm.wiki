@@ -47,6 +47,6 @@ In case of problems with the build, please tell us including the following thing
 
 - [Simulation Environment](Simulation-Environment)
 - [Slang](Slang)
-- [JIT compiler](JIT)
+- [JIT compiler](JIT-Compiler)
 - [Debugging - GDB](gdb)
 - [Debugging Windows ARM64 builds with Visual Studio](Debugging-ARM64-on-Windows-with-Visual-Studio)
