@@ -33,16 +33,6 @@ Welcome to the Pharo VM wiki! This is a continuation of the work in Opensmalltak
 - [Developer documentation](#developer-documentation)
 - [How to contribute](How-to-contribute)
 
-# Troubleshooting
-
-In case of problems with the build, please tell us including the following things: 
-
-- Command executed
-- CMakeFiles/CMakeOutput.log
-- CMakeFiles/CMakeError.log
-- CMakeCache.txt
-- If you are using windows, please include the output of ```cygcheck -s ```
-
 # Developer documentation
 
 - [Simulation Environment](Simulation-Environment)
