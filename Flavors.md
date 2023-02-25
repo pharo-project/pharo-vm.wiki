@@ -1,5 +1,4 @@
-## Flavors
-
+The VM has multiple "flavors", which target different types of VM to be built.
 The accepted flavours for the moment are as follows:
 
 - *StackVM*: VM with context to native stack mapping, without JIT
@@ -13,7 +12,3 @@ By default the cmake build will build a CogVM, that is, a VM configuration with 
 
 `cmake -DFLAVOUR=[your flavour] .`
 
-The accepted flavours for the moment are as follows:
-
-- *CoInterpreterWithQueueFFI*: VM including JIT
-- *StackVM*: VM with context to native stack mapping, without JI
