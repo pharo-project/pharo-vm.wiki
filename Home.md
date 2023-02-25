@@ -28,15 +28,13 @@ Welcome to the Pharo VM wiki! This is a continuation of the work in Opensmalltak
       - [Compiling ARM64 third party dependencies](Building-Linux-ARM64-Third-Party-Dependencies)
       - [Compiling ARM32 third party dependencies](Building-Linux-ARM32-Third-Party-Dependencies)
   - [Troubleshooting](Troubleshooting)
-- [Source Directory Structure](Source-Directory-Structure)
 - [Continuous Integration](Continuous-Integration)
 - [Developer documentation](#developer-documentation)
+  - [Source Directory Structure](Source-Directory-Structure)
+  - [Simulation Environment](Simulation-Environment)
+  - [Slang](Slang)
+  - [JIT compiler](JIT-Compiler)
+  - [Debugging - GDB](gdb)
+  - [Debugging Windows ARM64 builds with Visual Studio](Debugging-ARM64-on-Windows-with-Visual-Studio)
 - [How to contribute](How-to-contribute)
 
-# Developer documentation
-
-- [Simulation Environment](Simulation-Environment)
-- [Slang](Slang)
-- [JIT compiler](JIT-Compiler)
-- [Debugging - GDB](gdb)
-- [Debugging Windows ARM64 builds with Visual Studio](Debugging-ARM64-on-Windows-with-Visual-Studio)
