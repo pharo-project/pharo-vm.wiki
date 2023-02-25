@@ -4,10 +4,10 @@ Welcome to the Pharo VM wiki! This is a continuation of the work in Opensmalltak
 
 # Table of Contents
 
-- [Building the Virtual Machine](#building-the-virtual-machine)
+- Building the Virtual Machine
+  - [Flavors](Flavors)
   - [Different VM Configurations](PharoVM-Versions)
   - [Build Options](CMake-Configuration-Options)
-  - [Flavors](Flavors)
   - Building in Different Platforms
     - [General Build Information](General-Build-Information)
     - Windows Build Information
@@ -28,6 +28,8 @@ Welcome to the Pharo VM wiki! This is a continuation of the work in Opensmalltak
       - [Compiling ARM64 third party dependencies](Building-Linux-ARM64-Third-Party-Dependencies)
       - [Compiling ARM32 third party dependencies](Building-Linux-ARM32-Third-Party-Dependencies)
   - [Troubleshooting](#troubleshooting)
+- [Source Directory Structure](Source-Directory-Structure)
+- [Continuous Integration](Continuous-Integration)
 - [Developer documentation](#developer-documentation)
 - [How to contribute](How-to-contribute)
 
