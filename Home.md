@@ -27,7 +27,7 @@ Welcome to the Pharo VM wiki! This is a continuation of the work in Opensmalltak
       - [Compiling i686 third party dependencies](Building-Linux-i686-(32bits)-Third-Party-Dependencies)
       - [Compiling ARM64 third party dependencies](Building-Linux-ARM64-Third-Party-Dependencies)
       - [Compiling ARM32 third party dependencies](Building-Linux-ARM32-Third-Party-Dependencies)
-  - [Troubleshooting](#troubleshooting)
+  - [Troubleshooting](Troubleshooting)
 - [Source Directory Structure](Source-Directory-Structure)
 - [Continuous Integration](Continuous-Integration)
 - [Developer documentation](#developer-documentation)
