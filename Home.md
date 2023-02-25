@@ -1,10 +1,13 @@
+# Introduction
+
+Welcome to the Pharo VM wiki! This is a continuation of the work in Opensmalltak-VM. Here you will find information about configuring and building the Virtual Machine.
+
 # Table of Contents
 
-- [Introduction](#introduction)
 - [Building the Virtual Machine](#building-the-virtual-machine)
   - [Different VM Configurations](PharoVM-Versions)
   - [Build Options](CMake-Configuration-Options)
-  - [Development Flow](Dev-flow)
+  - [Flavors](Flavors)
   - Building in Different Platforms
     - [General Build Information](General-Build-Information)
     - Windows Build Information
@@ -27,11 +30,6 @@
   - [Troubleshooting](#troubleshooting)
 - [Developer documentation](#developer-documentation)
 - [How to contribute](How-to-contribute)
-
-# Introduction
-
-Welcome to the Pharo VM wiki!
-This is a continuation of the work in Opensmalltak-VM.
 
 # Troubleshooting
 
