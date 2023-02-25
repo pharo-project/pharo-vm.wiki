@@ -11,6 +11,7 @@ Welcome to the Pharo VM wiki! This is a continuation of the work in Opensmalltak
   - Building in Different Platforms
     - [General Build Information](General-Build-Information)
     - [Detailed Build Guide](Detailed-Build-Guide)
+    - [Detailed Development Guide](Detailed-Development-Guide)
     - Windows Build Information
       - [Building on Windows](Building-on-Windows)
     - OSX Build Information
