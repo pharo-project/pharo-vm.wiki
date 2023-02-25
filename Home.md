@@ -10,6 +10,7 @@ Welcome to the Pharo VM wiki! This is a continuation of the work in Opensmalltak
   - [Build Options](CMake-Configuration-Options)
   - Building in Different Platforms
     - [General Build Information](General-Build-Information)
+    - [Detailed Build Guide](Detailed-Build-Guide)
     - Windows Build Information
       - [Building on Windows](Building-on-Windows)
     - OSX Build Information
