@@ -4,7 +4,7 @@ To Setup:
 ```bash
 $ sudo apt-get install debootstrap qemu-user-static schroot
 
-$ sudo qemu-debootstrap --arch=armhf buster arm32-raspbian http://archive.raspbian.org/raspbian
+$ sudo debootstrap --arch=armhf buster arm32-raspbian http://archive.raspbian.org/raspbian
 
 $ echo "[arm32-raspbian]
 description=Raspbian 10 (armhf/arm32)
