@@ -40,3 +40,5 @@ Welcome to the Pharo VM wiki! This is a continuation of the work in Opensmalltak
   - [Debugging Windows ARM64 builds with Visual Studio](Debugging-ARM64-on-Windows-with-Visual-Studio)
 - [How to contribute](How-to-contribute)
 - [Glossary](Glossary)
+
+- [Releasing a new version](Releasing-a-new-version)
