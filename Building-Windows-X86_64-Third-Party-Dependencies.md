@@ -78,8 +78,6 @@ make install
 freetype-2.12.1
 ===============
 
-It requres zlib, but it is included in libgit, so we don't worry for now.
-
 ```bash
 wget https://download.savannah.gnu.org/releases/freetype/freetype-2.12.1.tar.gz
 tar xvfz freetype-2.12.1.tar.gz
@@ -171,6 +169,10 @@ PKG_CONFIG_PATH="${BUILD_DIR}/lib/pkgconfig" \
 
 make install
 
+cd ${BUILD_DIR}/bin
+
+zip -y zlib-1.2.13.zip zlib1.dll
+
 ```
 
 cairo-1.17.4
@@ -221,4 +223,113 @@ meson install
 cd ${BUILD_DIR}/bin
 
 zip -y harfbuzz-5.3.1.zip libharfbuzz-0.dll
+```
+## libSSH2-1.10.0
+
+```
+wget https://github.com/libssh2/libssh2/releases/download/libssh2-1.10.0/libssh2-1.10.0.tar.gz
+
+tar xvfz libssh2-1.10.0.tar.gz
+
+cd libssh2-1.10.0/
+mkdir build
+cd build
+
+PKG_CONFIG_PATH="${BUILD_DIR}/lib/pkgconfig" \
+cmake .. \
+-B . \
+-DCMAKE_PREFIX_PATH=${BUILD_DIR} \
+-DCMAKE_INSTALL_PREFIX=${BUILD_DIR} \
+-DCRYPTO_BACKEND=OpenSSL \
+-DBUILD_SHARED_LIBS=ON \
+-DENABLE_ZLIB_COMPRESSION=ON \
+-DENABLE_DEBUG_LOGGING=ON
+
+cmake --build .
+cmake --build . --target install
+
+mv ${BUILD_DIR}/lib/liblibssh2.dll.a ${BUILD_DIR}/lib/libssh2.dll.a
+
+cd ${BUILD_DIR}/bin
+
+zip -y ssh2-1.10.0.zip libssh2-1-10-0-1.dll
+```
+
+## openssl-1.1.1k
+
+```
+cd ${BUILD_DIR}
+
+wget https://www.openssl.org/source/openssl-1.1.1k.tar.gz
+tar xvfz openssl-1.1.1k.tar.gz
+
+cd openssl-1.1.1k
+
+./config --prefix=${BUILD_DIR} 
+make install
+
+cd ${BUILD_DIR}/bin
+
+zip -y openssl-1.1.1k.zip libssl-1_1-x64.dll libcrypto-1_1-x64.dll
+```
+
+## libGit2-1.5.2
+
+```
+git clone https://github.com/libgit2/libgit2.git libgit2-1.5.2
+cd libgit2-1.5.2
+git checkout v1.5.2
+
+mkdir build
+cd build 
+
+PKG_CONFIG_PATH="${BUILD_DIR}/lib/pkgconfig" \
+cmake .. -B . \
+-DCMAKE_PREFIX_PATH=${BUILD_DIR} \
+-DCMAKE_INSTALL_PREFIX:PATH=${BUILD_DIR} \
+-DCMAKE_FIND_ROOT_PATH=${BUILD_DIR} \
+-DCMAKE_LIBRARY_PATH=${BUILD_DIR}/lib \
+-DCMAKE_INCLUDE_PATH=${BUILD_DIR}/include \
+-DCMAKE_SHARED_LIBRARY_NAME_WITH_VERSION=ON \
+-DUSE_SSH=ON \
+-DUSE_WINHTTP=ON \
+-DBUILD_EXAMPLES=ON 
+
+cmake --build . --target install
+
+cd ${BUILD_DIR}/bin
+
+zip -y libgit2-1.5.2.zip libgit2-1.5.dll
+
+cp libgit2-1.5.dll libgit2.dll
+zip -y libgit2-default-2023-04-14.zip libgit2.dll
+```
+
+## libGit2-1.6.4
+
+```
+git clone https://github.com/libgit2/libgit2.git libgit2-1.6.4
+cd libgit2-1.6.4
+git checkout v1.6.4
+
+mkdir build
+cd build 
+
+PKG_CONFIG_PATH="${BUILD_DIR}/lib/pkgconfig" \
+cmake .. -B . \
+-DCMAKE_PREFIX_PATH=${BUILD_DIR} \
+-DCMAKE_INSTALL_PREFIX:PATH=${BUILD_DIR} \
+-DCMAKE_FIND_ROOT_PATH=${BUILD_DIR} \
+-DCMAKE_LIBRARY_PATH=${BUILD_DIR}/lib \
+-DCMAKE_INCLUDE_PATH=${BUILD_DIR}/include \
+-DCMAKE_SHARED_LIBRARY_NAME_WITH_VERSION=ON \
+-DUSE_SSH=ON \
+-DUSE_WINHTTP=ON \
+-DBUILD_EXAMPLES=ON 
+
+cmake --build . --target install
+
+cd ${BUILD_DIR}/bin
+
+zip -y libgit2-1.6.4.zip libgit2-1.6.dll
 ```
