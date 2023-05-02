@@ -235,7 +235,7 @@ cd openssl-1.1.1k
 ### Compile
 
 ```bash
-./config --prefix=${BUILD_DIR}/ && make install
+CFLAGS="-mmacosx-version-min=10.7" ./config --prefix=${BUILD_DIR}/ && make install
 ```
 ### Fix RPaths and package zip
 
@@ -295,6 +295,54 @@ libssh2.dylib:
 	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1311.100.3)
 ```
 
+# libssh2-1.10.0
+
+### Download Sources
+
+```bash
+git clone git@github.com:libssh2/libssh2.git
+cd libssh2
+git checkout libssh2-1.10.0 
+```
+
+### Compile
+```bash
+mkdir build
+cd build
+
+CFLAGS="-mmacosx-version-min=10.7" PKG_CONFIG_PATH="${BUILD_DIR}/lib/pkgconfig" \
+cmake .. \
+-B . \
+-DCMAKE_PREFIX_PATH=${BUILD_DIR} \
+-DCMAKE_INSTALL_PREFIX=${BUILD_DIR} \
+-DCRYPTO_BACKEND=OpenSSL \
+-DBUILD_SHARED_LIBS=ON \
+-DENABLE_ZLIB_COMPRESSION=ON
+
+cmake --build .
+cmake --build . --target install
+```
+
+### Fix RPaths and package zip
+
+```bash
+install_name_tool -id @executable_path/Plugins/libssh2.1.0.1.dylib libssh2.1.0.1.dylib
+
+zip -y libssh2-1.10.0.zip libssh*dylib
+```
+
+### Check with otool -L
+
+```bash
+otool -L libssh2.dylib
+libssh2.dylib:
+	@executable_path/Plugins/libssh2.1.0.1.dylib (compatibility version 1.0.0, current version 1.0.1)
+	@executable_path/Plugins/libssl.1.1.dylib (compatibility version 1.1.0, current version 1.1.0)
+	@executable_path/Plugins/libcrypto.1.1.dylib (compatibility version 1.1.0, current version 1.1.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1311.100.3)
+```
+
+
 # libgit2-1.4.4
 
 ### Download Sources
@@ -336,6 +384,86 @@ libgit2.1.4.4.dylib:
 	/usr/lib/libiconv.2.dylib (compatibility version 7.0.0, current version 7.0.0)
 	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1311.100.3)
 ```
+
+
+# libgit2-1.5.2
+
+### Download Sources
+
+```bash
+git clone git@github.com:libgit2/libgit2.git
+cd libgit2
+git checkout v1.5.2 
+```
+
+### Compile
+
+```bash
+mkdir build
+cd build 
+
+CFLAGS="-mmacosx-version-min=10.7" PKG_CONFIG_PATH="${BUILD_DIR}/lib/pkgconfig" \
+cmake .. -B . \
+-DCMAKE_PREFIX_PATH=${BUILD_DIR} \
+-DCMAKE_INSTALL_PREFIX:PATH=${BUILD_DIR} \
+-DCMAKE_FIND_ROOT_PATH=${BUILD_DIR} \
+-DCMAKE_LIBRARY_PATH=${BUILD_DIR}/lib \
+-DCMAKE_INCLUDE_PATH=${BUILD_DIR}/include \
+-DUSE_SSH=ON \
+-DBUILD_EXAMPLES=ON 
+
+cmake --build . --target install
+```
+
+### Fix RPaths and package zip
+
+```bash
+install_name_tool -id @executable_path/Plugins/libgit2.1.5.2.dylib libgit2.1.5.2.dylib
+
+zip -y libgit2-1.5.2.zip libgit2.1.5.2.dylib
+zip -y libgit2-1.5.2.zip libgit2.1.5.dylib
+zip -y libgit2-default-2023-04-14.zip libgit2.dylib
+```
+
+# libgit2-1.6.4
+
+### Download Sources
+
+```bash
+git clone git@github.com:libgit2/libgit2.git
+cd libgit2
+git checkout v1.6.4 
+```
+
+### Compile
+
+```bash
+mkdir build1.6.4
+cd build1.6.4 
+
+CFLAGS="-mmacosx-version-min=10.7" PKG_CONFIG_PATH="${BUILD_DIR}/lib/pkgconfig" \
+cmake .. -B . \
+-DCMAKE_PREFIX_PATH=${BUILD_DIR} \
+-DCMAKE_INSTALL_PREFIX:PATH=${BUILD_DIR} \
+-DCMAKE_FIND_ROOT_PATH=${BUILD_DIR} \
+-DCMAKE_LIBRARY_PATH=${BUILD_DIR}/lib \
+-DCMAKE_INCLUDE_PATH=${BUILD_DIR}/include \
+-DUSE_SSH=ON \
+-DBUILD_EXAMPLES=ON 
+
+cmake --build . --target install
+```
+
+### Fix RPaths and package zip
+
+```bash
+install_name_tool -id @executable_path/Plugins/libgit2.1.6.4.dylib libgit2.1.6.4.dylib
+
+zip -y libgit2-1.6.4.zip libgit2.1.6.4.dylib
+zip -y libgit2-1.6.4.zip libgit2.1.6.dylib
+```
+
+
 
 # libgit2-1.0.1
 
