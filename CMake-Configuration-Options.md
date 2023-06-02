@@ -4,7 +4,7 @@ Such configuration options can be modified from CMake-aware IDEs (e.g., Visual s
 # Features
 
 - **FLAVOUR**: The kind of VM to generate. Possible values: `StackVM`, `CoInterpreter`. Default: `CoInterpreter`
-- **ALWAYS_INTERACTIVE**: Configure the VM to be interactive by default. Default `FALSE`
+- **ALWAYS_INTERACTIVE**: Configure the VM to be interactive by default. Default `FALSE`. Note that a non-interactive VM still contains the UI that can be activated using a Pharo image parameter `./pharo Pharo.image --interactive`
 - **FEATURE_FFI**: Configure and compile support for FFI in the VM. Default `TRUE`
 - **FEATURE_SOCKETS**: Configure and compile support for sockets in the VM. Default `TRUE`
 
