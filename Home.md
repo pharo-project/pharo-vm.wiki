@@ -26,6 +26,7 @@ Welcome to the Pharo VM wiki! This is a continuation of the work in Opensmalltak
       - [Compiling in Fedora](Compiling-in-Fedora)
       - [Compiling in Debian](Compiling-in-Debian)
       - [Compiling in Ubuntu/Mint](Compiling-in-Ubuntu)
+      - [Compiling in NixOS](Compiling-in-NixOS)
       - [Compiling i686 third party dependencies](Building-Linux-i686-(32bits)-Third-Party-Dependencies)
       - [Compiling ARM64 third party dependencies](Building-Linux-ARM64-Third-Party-Dependencies)
       - [Compiling ARM32 third party dependencies](Building-Linux-ARM32-Third-Party-Dependencies)
