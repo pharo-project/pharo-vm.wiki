@@ -5,7 +5,7 @@ also work for any Nix installation, but it has only been tested on NixOS.
 
 The source files should *not* be directly downloaded from the git repository of Pharo, because they lack some
 generated artifacts required for bootstrapping. Instead, they should be downloaded
-[here](http://files.pharo.org/image/110/stable-64.zip).
+[here](https://files.pharo.org/vm/pharo-spur64-headless/Linux-x86_64/source/PharoVM-10.0.5-2757766-Linux-x86_64-c-src.tar.gz).
 
 Since out-of-build sources is encouraged, we will assume that the directory containing the source code is
 located at `<source-directory>`, and that the current directory in what follows is the build directory.
