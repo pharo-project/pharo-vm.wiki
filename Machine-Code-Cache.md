@@ -79,7 +79,7 @@ The analysis start in compactCogCompiledCode method.
         - Now is going to compact the cases of the PICs and removing if there are no cases. The PIC is one block which can contain holes (if there is a hole in the middle of the PIC it moves up all the other PICs? do we assume there are no holes in the PIC?).
 - planCompaction
     - At this point we need to move the methods to a new place and fix the references.
-    - This method skips the space that is free and iterates over the cog method. It starts at 0 and goes back, the negative numbering is because we are moving from right to the left. If it is not free, the method is planned to move to the delta by updating its objectHeader.
+    - This method skips the space that is free and iterates over the cog method. It starts at 0 and goes back (negative numbering). If it is not free, the method is planned to move to the delta by updating its objectHeader.
 - relocateMethodsPreCompaction
     - Patch the calls from each method to its references, this is, updating the calls to the new location but not yet moving the methods to a new location.
     - relocateAndPruneYoungReferrers
