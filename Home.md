@@ -41,6 +41,7 @@ Welcome to the Pharo VM wiki! This is a continuation of the work in Opensmalltak
   - [Process Scheduling](https://github.com/pharo-project/pharo-vm/wiki/Process-Scheduling)
   - [Garbage Collection](https://github.com/pharo-project/pharo-vm/wiki/Garbage-collector)
   - [JIT compiler](JIT-Compiler)
+  - [Machine Code Cache](Machine-Code-Cache)
   - [Debugging - GDB](gdb)
   - [Debugging Windows ARM64 builds with Visual Studio](Debugging-ARM64-on-Windows-with-Visual-Studio)
 - [How to contribute](How-to-contribute)
