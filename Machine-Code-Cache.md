@@ -24,10 +24,12 @@ A counter of incoming references is kept on each of the methods/caches in the me
 
 A compiled method in the stack will be added to the machine code cache with its Cog method counter (CMC) set to 7. Successive compactions will decrement the Cog method counters (using heuristics) in divisions by 2, rounded downwards. So given a compaction pass:
 
-CMC set to 7 and 6 will be set to 3, 
-CMC set to 5 and 4 will be set to 2. 
+  - CMC set to 7 and 6 will be set to 3, 
+  - CMC set to 5 and 4 will be set to 2. 
+  - In a following compaction pass, CMC will be set to 1.
+  - At the end of the process all methods in the section are set to 0. 
 
-In a following compaction pass, CMC will be set to 1, and at the end of the process all methods in the section are set to 0. The behavior is configured in multiple parts in the Cogit source code:  #incrementUsageOfTargetIfLinkedSend:mcpc:ignored:, #compactCompiledCode and #initialClosedPICUsageCount
+This behavior is configured in multiple parts in the Cogit source code:  #incrementUsageOfTargetIfLinkedSend:mcpc:ignored:, #compactCompiledCode and #initialClosedPICUsageCount
 
 __[We could explore different combinations of numbers]__
 
