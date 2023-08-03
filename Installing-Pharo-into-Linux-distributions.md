@@ -171,7 +171,7 @@ $ nix-env -iA pharo
 ```
 This requires that you have an appropriate [channel](https://nixos.wiki/wiki/Nix_channels) setup.
 
-### Nix3
+#### Nix3
 
 Since flakes, Nix has a new experimental cli. Using it, you can install `pharo` in user-side with
 ```bash
