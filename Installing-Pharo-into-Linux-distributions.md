@@ -1,4 +1,4 @@
-We are using OpenBuilService to generate packages for different distributions.
+We are using OpenBuildService to generate packages for different distributions.
 These packages have the advantage that they are installed using the package manager of the Linux distribution. 
 They are built against the dependencies presented in the distribution, so it improves the stability and behaves correctly when interacting with installing libraries.
 You can install the ```pharo``` package for the VM or ```pharo-ui``` for the pharo vm, the pharo-ui script and all its dependencies.
@@ -10,6 +10,7 @@ We have support for the following distributions:
  - Arch
  - Fedora 32/33
  - OpenSuse Tumbleweed / Leap 15.2
+ - NixOS: nixpkgs 23.11 / unstable
 
 ## Installing instructions
 
@@ -147,3 +148,40 @@ zypper addrepo https://download.opensuse.org/repositories/devel:languages:pharo:
 zypper refresh
 zypper install pharo9-ui
 ```
+
+### NixOS
+
+The `pharo` is present in `nixpkgs` starting from version `23.11`, and can therefore be installed as any other package. Here are listed the install instructions for common setups with NixOS.
+
+#### Home-manager
+
+With [home-manager](https://nix-community.github.io/home-manager), add the following to your `home.nix`. This will result in a user-side installation.
+
+```nix
+home.packages = [ pkgs.pharo ];
+```
+
+Then you need to execute `home-manager switch` for the change to take effect.
+
+#### Nix
+
+With Nix, you can imperatively install `pharo` in used-side.
+```bash
+$ nix-env -iA pharo
+```
+This requires that you have an appropriate [channel](https://nixos.wiki/wiki/Nix_channels) setup.
+
+### Nix3
+
+Since flakes, Nix has a new experimental cli. Using it, you can install `pharo` in user-side with
+```bash
+$ nix profile install nixpkgs#pharo
+```
+
+#### NixOS
+
+You can install `pharo` system-wide by changing adding to your system module in `configuration.nix`
+```nix
+environment.systemPackages = [ pkgs.pharo ];
+```
+Then you need to run (as root) `nixos-rebuild switch` for the change to take effect.
