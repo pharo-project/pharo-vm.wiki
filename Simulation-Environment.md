@@ -27,32 +27,40 @@ Then, the `BaselineOfVMMaker` should be installed through `Metacello`.
 
 ## Launching the Simulator
 
-The simulator can be launched through the following scripts.
-The simulator can be parameterized with the word size, class to use as memory manager, set of bytecodes, and then the image to be launched.
-The class `StackInterpreterSimulator` launches the non-JIT simulation while `CogVMSimulator` launches the JIT simulation.
+The simulator can be launched through the following scripts. It can be parameterized with the word size, class to use as memory manager, set of bytecodes, and then the image to be launched.
 
+### Launching the Stack Interpreter Simulator
+
+The following script launches the non-JIT simulation currently implemented by `StackInterpreterSimulator`.
 
 ```smalltalk
-InterpreterStackPages initialize.
+| options stackInterpreterSimulator |
+
+VMStackPages initialize.
 options := {
     #ObjectMemory -> #Spur64BitCoMemoryManager.
     #BytesPerWord -> 8
 } asDictionary.
 
-c := StackInterpreterSimulator newWithOptions: options.
-c openOn: Smalltalk imagePath extraMemory: 100000.
-c run.
+stackInterpreterSimulator := StackInterpreterSimulator newWithOptions: options.
+stackInterpreterSimulator openOn: Smalltalk imagePath extraMemory: 100000.
+stackInterpreterSimulator run.
 ```
 
+### Launching the Cog VM Simulator
+
+The followin script launches the JIT simulation implemented in `CogVMSimulator`.
+
 ```smalltalk
-InterpreterStackPages initialize.
+| options cogVMSimulator |
+VMStackPages initialize.
 options := {
     #ObjectMemory -> #Spur64BitCoMemoryManager.
     #ISA -> #aarch64.
     #BytesPerWord -> 8
 } asDictionary.
 
-c := CogVMSimulator newWithOptions: options.
-c openOn: Smalltalk imagePath extraMemory: 100000.
-c run.
+cogVMSimulator := CogVMSimulator newWithOptions: options.
+cogVMSimulator openOn: Smalltalk imagePath extraMemory: 100000.
+cogVMSimulator run.
 ```
