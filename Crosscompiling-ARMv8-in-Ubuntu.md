@@ -5,10 +5,10 @@ To Setup:
 ```bash
 $ sudo apt-get install debootstrap qemu-user-static schroot
 
-$ sudo qemu-debootstrap --arch=arm64 focal arm64-ubuntu
+$ sudo debootstrap --arch=arm64 mantic arm64-ubuntu
 
 $ echo "[arm64-ubuntu]
-description=Ubuntu 20.04 Focal (arm64)
+description=Ubuntu 23.10 Mantic (arm64)
 directory=$(pwd)/arm64-ubuntu
 root-users=$(whoami)
 users=$(whoami)
