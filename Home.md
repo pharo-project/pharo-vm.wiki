@@ -40,7 +40,7 @@ Welcome to the Pharo VM wiki! This is a continuation of the work in Opensmalltak
   - [Structure of the memory](https://github.com/pharo-project/pharo-vm/wiki/How-is-Pharo-memory-structured-when-an-image-is-open-%3F)
   - [Process Scheduling](https://github.com/pharo-project/pharo-vm/wiki/Process-Scheduling)
   - [Garbage Collection](https://github.com/pharo-project/pharo-vm/wiki/Garbage-collector)
-  - [Interpreter](Interpreter)
+  - [Interpreter](Bytecode Interpreter)
   - [JIT compiler](JIT-Compiler)
   - [Machine Code Cache](Machine-Code-Cache)
   - [Debugging - GDB](gdb)
