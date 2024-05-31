@@ -8,6 +8,7 @@ Welcome to the Pharo VM wiki! This is a continuation of the work in Opensmalltak
   - [Flavors](Flavors)
   - [Different VM Configurations](PharoVM-Versions)
   - [Build Options](CMake-Configuration-Options)
+  - [About Branches](About-Branches)
   - Building in Different Platforms
     - [General Build Information](General-Build-Information)
     - [Detailed Build Guide](Detailed-Build-Guide)
