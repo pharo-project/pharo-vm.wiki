@@ -45,6 +45,7 @@ Welcome to the Pharo VM wiki! This is a continuation of the work in Opensmalltak
   - [JIT compiler](JIT-Compiler)
   - [Machine Code Cache](Machine-Code-Cache)
   - [Debugging - GDB](gdb)
+  - [Debugging - WinDBG (Windows)](Debugging-WinDBG)
   - [Debugging Windows ARM64 builds with Visual Studio](Debugging-ARM64-on-Windows-with-Visual-Studio)
 - [How to contribute](How-to-contribute)
 - [Glossary](Glossary)
