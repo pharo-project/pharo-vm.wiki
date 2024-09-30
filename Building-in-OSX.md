@@ -5,7 +5,7 @@ To do so, we give both parameter for saying where the source is (-S) and where t
 
 ```bash
 $ git clone git@github.com:pharo-project/pharo-vm.git
-$ cmake -S pharo-vm -B build
+$ cmake -S pharo-vm -B build -DPHARO_DEPENDENCIES_PREFER_DOWNLOAD_BINARIES=TRUE
 $ cd build
 $ make install
 ```
