@@ -2,12 +2,16 @@ This repository hosts different versions of the VM.
 Each of them applies to different versions of Pharo. 
 Each version is handled in a different branch.
 
+Notice that the VM versionning does not follow Pharo's versionning, for practical reasons.
+For example, currently the stable virtual machine (10.3.x) is used for Pharo versions 9 through 13, and is hosted in a single branch.
+
 ## Branches
 
 ### Main Branches
 
-- [pharo-10](https://github.com/pharo-project/pharo-vm):  The current PharoVM **development**. (Default)
-- [pharo-9](https://github.com/pharo-project/pharo-vm/tree/pharo-9): The **stable** branch (See releases).
+- [pharo-12](https://github.com/pharo-project/pharo-vm):  The current **development** branch.
+- [pharo-10](https://github.com/pharo-project/pharo-vm):  The current **stable** branch.
+- [pharo-9](https://github.com/pharo-project/pharo-vm/tree/pharo-9): Old **stable** branch.
 
 ### Legacy Branches
 
