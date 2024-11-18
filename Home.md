@@ -4,34 +4,35 @@ Welcome to the Pharo VM wiki! This is a continuation of the work in Opensmalltak
 
 # Table of Contents
 
+- [About Branches](About-Branches)
+- [Release Artifacts](About-Release-Artifacts)
 - Building the Virtual Machine
   - [Flavors](Flavors)
   - [Different VM Configurations](PharoVM-Versions)
   - [Build Options](CMake-Configuration-Options)
-  - [About Branches](About-Branches)
-  - Building in Different Platforms
-    - [General Build Information](General-Build-Information)
-    - [Detailed Build Guide](Detailed-Build-Guide)
-    - [Detailed Development Guide](Detailed-Development-Guide)
-    - Windows Build Information
-      - [Building on Windows](Building-on-Windows)
-    - OSX Build Information
-      - [Compiling OSX third party dependencies](Building-OSX-ARM64-Third-Party-Dependencies)
-      - [Building in OSX](Building-in-OSX)
-    - Linux Build Information
-      - [Open Build Service](Pharo-on-Open-Build-Service)
-      - [Installing Pharo into Linux Distributions](Installing-Pharo-into-Linux-distributions)
-      - [Cross Compiling ARM64 in Ubuntu](Crosscompiling-ARMv8-in-Ubuntu)
-      - [Cross Compiling ARM32 in Ubuntu](Crosscompiling-ARMv7-in-Ubuntu-for-Rasbian)
-      - [Compiling in Manjaro ARM64](Compiling-in-Manjaro-ARM64)
-      - [Compiling in Fedora](Compiling-in-Fedora)
-      - [Compiling in Debian](Compiling-in-Debian)
-      - [Compiling in Ubuntu/Mint](Compiling-in-Ubuntu)
-      - [Compiling in NixOS](Compiling-in-NixOS)
-      - [Compiling i686 third party dependencies](Building-Linux-i686-(32bits)-Third-Party-Dependencies)
-      - [Compiling ARM64 third party dependencies](Building-Linux-ARM64-Third-Party-Dependencies)
-      - [Compiling ARM32 third party dependencies](Building-Linux-ARM32-Third-Party-Dependencies)
-  - [Troubleshooting](Troubleshooting)
+- Building in Different Platforms
+  - [General Build Information](General-Build-Information)
+  - [Detailed Build Guide](Detailed-Build-Guide)
+  - [Detailed Development Guide](Detailed-Development-Guide)
+  - Windows Build Information
+    - [Building on Windows](Building-on-Windows)
+  - OSX Build Information
+    - [Compiling OSX third party dependencies](Building-OSX-ARM64-Third-Party-Dependencies)
+    - [Building in OSX](Building-in-OSX)
+  - Linux Build Information
+    - [Open Build Service](Pharo-on-Open-Build-Service)
+    - [Installing Pharo into Linux Distributions](Installing-Pharo-into-Linux-distributions)
+    - [Cross Compiling ARM64 in Ubuntu](Crosscompiling-ARMv8-in-Ubuntu)
+    - [Cross Compiling ARM32 in Ubuntu](Crosscompiling-ARMv7-in-Ubuntu-for-Rasbian)
+    - [Compiling in Manjaro ARM64](Compiling-in-Manjaro-ARM64)
+    - [Compiling in Fedora](Compiling-in-Fedora)
+    - [Compiling in Debian](Compiling-in-Debian)
+    - [Compiling in Ubuntu/Mint](Compiling-in-Ubuntu)
+    - [Compiling in NixOS](Compiling-in-NixOS)
+    - [Compiling i686 third party dependencies](Building-Linux-i686-(32bits)-Third-Party-Dependencies)
+    - [Compiling ARM64 third party dependencies](Building-Linux-ARM64-Third-Party-Dependencies)
+    - [Compiling ARM32 third party dependencies](Building-Linux-ARM32-Third-Party-Dependencies)
+- [Troubleshooting](Troubleshooting)
 - [Continuous Integration](Continuous-Integration)
 - [Developer documentation](#developer-documentation)
   - [Source Directory Structure](Source-Directory-Structure)
