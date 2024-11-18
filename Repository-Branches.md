@@ -9,8 +9,8 @@ For example, currently the stable virtual machine (10.3.x) is used for Pharo ver
 
 ### Main Branches
 
-- [pharo-12](https://github.com/pharo-project/pharo-vm):  The current **development** branch.
-- [pharo-10](https://github.com/pharo-project/pharo-vm):  The current **stable** branch.
+- [pharo-12](https://github.com/pharo-project/pharo-vm/tree/pharo-12):  The current **development** branch.
+- [pharo-10](https://github.com/pharo-project/pharo-vm/tree/pharo-10):  The current **stable** branch.
 - [pharo-9](https://github.com/pharo-project/pharo-vm/tree/pharo-9): Old **stable** branch.
 
 ### Legacy Branches
