@@ -5,7 +5,7 @@ Welcome to the Pharo VM wiki! This is a continuation of the work in Opensmalltak
 # Table of Contents
 
 - [About Branches](About-Branches)
-- [Release Artifacts](About-Release-Artifacts)
+- [Build and Release Artifacts](About-Release-Artifacts)
 - Building the Virtual Machine
   - [Flavors](Flavors)
   - [Different VM Configurations](PharoVM-Versions)
