@@ -1,3 +1,6 @@
+- [Continuous Integration](Continuous-Integration)
+
+
 - Building the Virtual Machine
   - [Flavors](Flavors)
   - [Different VM Configurations](PharoVM-Versions)
