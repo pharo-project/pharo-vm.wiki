@@ -10,4 +10,4 @@ Making a new release involves the following:
     - Updating the CHANGELOG.md file
 4. **Tag:** Once the PR in the previous is accepted, tag that commit. That will launch the CI process and eventually upload a new version!
 
-**Note:** Previos releases required putting the version info in the `CMakeLists.txt` file. This prevented us from using full fledged semantic versions with suffixes. Since 10.3.3 we are extracting the version automatically from the last tag in the branch at build time. Non-release commits (intermediate night builds) will not be tagged and include the distance to the previous tag in number of commits.
+**Note:** Previous releases required putting the version info in the `CMakeLists.txt` file. This prevented us from using full fledged semantic versions with suffixes. Since 10.3.3 we are extracting the version automatically from the last tag in the branch at build time. Non-release commits (intermediate night builds) will not be tagged and include the distance to the previous tag in number of commits.
