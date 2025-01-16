@@ -31,6 +31,7 @@ Before VM 10.3.3, archive file names followed the following schema
 
 where:
  - _version_: is the semantic version of the archive
+ - _delta_: the number of commits since the last release. A non-zero delta specifies a nightly/intermediate build.
  - _SHA_: is the sha of the committish of the build
  - _platform_: is one of (Linux, Darwin, Windows)
  - _ARCH_: is the CPU architecture for the build
