@@ -11,5 +11,3 @@ The repositories contain the following kind of packages
     - And https://bbs.archlinux.org/viewtopic.php?id=295791
  - One `pharo-[pharo version]` package: a virtual package depending on the stable VM for that pharo version (somehow a reification of this table: https://github.com/pharo-project/pharo-vm/wiki/Versions,-Builds-and-Branches). This package will be versionned using the Pharo release version numbers.
  - One `pharo-[pharo version]-ide`: package: a virtual package depending on `pharo-[pharo version]` and any IDE specific dependencies (think SDL).  This package will be versionned using the Pharo release version numbers.
-
-I'll move this to the wiki to store it in a more friendly place
