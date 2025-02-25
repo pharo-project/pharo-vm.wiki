@@ -12,4 +12,4 @@ If you are interested on understanding how branches and build artifacts are orga
 - [Repository Branches](Repository-Branches)
 - [Build and Release Artifacts](About-Build-and-Artifacts)
 - [Releasing a new version](Releasing-a-new-version)
-- [Open build service](obs)
+- [Open build service](Pharo-in-Open-Build-Service)
