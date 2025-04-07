@@ -2,10 +2,12 @@ One common optimization for language interpreters is to put critical variables i
 From the point of view of a C program, this is implementable by caching those variables in local variables, hinting the C compiler to better optimize the reads/writes to those variables.
 Usual candidates for those optimizations are variables such as the `stackPointer`, the `framePointer`, the `instructionPointer` or even the value at the top of the stack.
 
-A more general description of the optimization can be found in the following article:
-[VMGen - A Generator of Efficient Virtual Machine Interpreters](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.16.7676&rep=rep1&type=pdf)
+A description of the implementation can be found in the paper: [Interpreter Register Autolocalisation: Improving the Performance
+of Efficient Interpreters](https://dl.acm.org/doi/pdf/10.1145/3532512.3532518)
 
-This page describes the (in-progress) approach and the historical implementation of localization within the Slang VM generator.
+A more general description of the optimization can be found in the following article: [VMGen - A Generator of Efficient Virtual Machine Interpreters](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=f2e413cbf9f6e4ed82c83880204b550af49793b2)
+
+This page describes the approach and the historical implementation of localization within the Slang VM generator.
 
 ## Variable Localization in Slang
 
