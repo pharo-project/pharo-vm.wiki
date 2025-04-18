@@ -5,7 +5,11 @@ The VM simulation environment, described in [two decades of smalltalk vm develop
 The current simulation environment and VM generator runs on top in Pharo 9 and Pharo 10.
 If you're not interested on working in JIT simulation, a standard Pharo development environment is enough.
 
-If you're interested on JIT simulation, you will need to install the [Unicorn](https://www.unicorn-engine.org/) machine code simulation library.
+If you're interested on JIT simulation, you will need to install 
+
+- the LLVM disassembler. Just get it from your friend package manager.
+
+- the [Unicorn](https://www.unicorn-engine.org/) machine code simulation library.
 To install this library, go to https://github.com/pharo-project/unicorn/tree/pharo-vm-unicorn2 (pay attention to the branch) and follow the build instructions (usually boiled down to a `make install`).
 
 ## Building from the VM simulator git repository
