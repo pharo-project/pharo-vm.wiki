@@ -2,8 +2,8 @@ The following table specifies what VM version is expected for each Pharo image v
 
 | Pharo Version | Pharo VM versions |
 | ------------- | ----------------- |
-| 13.0 (alpha)  | 10.3.3            |
-| 12.0 (stable) | 10.3.3            |
+| 13.0 (alpha)  | 10.3.4            |
+| 12.0 (stable) | 10.3.4            |
 | 11.0          | 10.3.3            |
 | 10.0          | 10.3.3            |
 
