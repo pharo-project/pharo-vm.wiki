@@ -33,7 +33,7 @@ Then, the `BaselineOfVMMaker` should be installed through `Metacello`.
 
 The simulator can be launched through the following scripts. It can be parameterized with the word size, class to use as memory manager, set of bytecodes, and then the image to be launched.
 
-### Launching the Stack Interpreter Simulator
+### Launching the Stack Interpreter Simulator (maybe not working now 👎)
 
 The following script launches the non-JIT simulation currently implemented by `StackInterpreterSimulator`.
 
