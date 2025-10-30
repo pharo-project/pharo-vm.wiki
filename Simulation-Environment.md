@@ -59,6 +59,7 @@ The followin script launches the JIT simulation implemented in `CogVMSimulator`.
 | options cogVMSimulator |
 VMStackPages initialize.
 options := {
+    #COGVM -> true.
     #ObjectMemory -> #Spur64BitCoMemoryManager.
     #ISA -> #aarch64.
     #BytesPerWord -> 8
