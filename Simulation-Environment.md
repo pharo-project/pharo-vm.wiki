@@ -1,5 +1,15 @@
 The VM simulation environment, described in [two decades of smalltalk vm development](https://dl.acm.org/doi/10.1145/3281287.3281295) and [Cross-ISA Testing of the Pharo VM: Lessons Learned While Porting to ARMv8](https://hal.inria.fr/hal-03332033/) can be obtained in many different ways.
 
+The VM simulation environment can help during the VM development on two aspects
+- 1- mere interpretation of an image execution.
+- 2 - test execution. 
+
+The raw interpretation of a Pharo image (1 above) is powerful but you will quickly face problems for example executing FFI calls.
+This solution works if you succeed to get an image saved just a few messages before the point you want to explore. 
+
+The execution of tests (2 above) is much more reliable and this is our suggested approach. There the similation environment is managed by the tests and in general you do not have to fight with Pharo runtime configuration to get the tests executed. 
+
+
 ## Dependencies
 
 The current simulation environment and VM generator runs on top in Pharo 9 and Pharo 10.
