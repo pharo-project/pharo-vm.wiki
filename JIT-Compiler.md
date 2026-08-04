@@ -1,7 +1,7 @@
 ## Interpreter Optimizations -- Static Type predictions
 
 Pharo's interpreter implements for many of its bytecodes static type predictions.
-Static typre predictions inline the common case in the bytecode with type checks, for example for integer arithmetic, and falls back to user-defined methods if not suitable.
+Static type predictions inline the common case in the bytecode with type checks, for example for integer arithmetic, and falls back to user-defined methods if not suitable.
 This is the case for example of the add bytecode illustrated below.
 
 ```smalltalk
